@@ -1,118 +1,118 @@
 {
  "season": "2026-27",
- "updated_at": "2026-11-29T11:45:42Z",
+ "updated_at": "2026-11-29T19:59:40Z",
  "has_backtest": true,
  "leagues": [
   {
    "code": "PL",
    "name": "Premier League",
    "country": "England",
-   "updated_at": "2026-11-29T11:44:25Z",
+   "updated_at": "2026-11-29T19:58:24Z",
    "matchday": {
-    "current": 12,
+    "current": 13,
     "total": 38,
-    "matches_played": 114,
+    "matches_played": 120,
     "matches_total": 380
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-11-29T11:44:23Z",
+   "model_as_of": "2026-11-29T19:58:21Z",
    "has_history": true
   },
   {
    "code": "PD",
    "name": "LaLiga",
    "country": "Spain",
-   "updated_at": "2026-11-29T11:44:36Z",
+   "updated_at": "2026-11-29T19:58:35Z",
    "matchday": {
     "current": 8,
     "total": 38,
-    "matches_played": 134,
+    "matches_played": 137,
     "matches_total": 380
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-11-29T01:02:53Z",
+   "model_as_of": "2026-11-29T19:58:34Z",
    "has_history": true
   },
   {
    "code": "SA",
    "name": "Serie A",
    "country": "Italy",
-   "updated_at": "2026-11-29T11:44:49Z",
+   "updated_at": "2026-11-29T19:58:48Z",
    "matchday": {
     "current": 13,
     "total": 38,
-    "matches_played": 124,
+    "matches_played": 127,
     "matches_total": 380
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-11-29T01:03:06Z",
+   "model_as_of": "2026-11-29T19:58:47Z",
    "has_history": true
   },
   {
    "code": "BL1",
    "name": "Bundesliga",
    "country": "Germany",
-   "updated_at": "2026-11-29T11:45:04Z",
+   "updated_at": "2026-11-29T19:59:01Z",
    "matchday": {
     "current": 11,
     "total": 34,
-    "matches_played": 91,
+    "matches_played": 98,
     "matches_total": 306
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-11-29T11:45:03Z",
+   "model_as_of": "2026-11-29T19:59:00Z",
    "has_history": true
   },
   {
    "code": "FL1",
    "name": "Ligue 1",
    "country": "France",
-   "updated_at": "2026-11-29T11:45:15Z",
+   "updated_at": "2026-11-29T19:59:14Z",
    "matchday": {
     "current": 12,
     "total": 34,
-    "matches_played": 105,
+    "matches_played": 107,
     "matches_total": 306
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-11-29T01:03:33Z",
+   "model_as_of": "2026-11-29T19:59:13Z",
    "has_history": true
   },
   {
    "code": "DED",
    "name": "Eredivisie",
    "country": "Netherlands",
-   "updated_at": "2026-11-29T11:45:29Z",
+   "updated_at": "2026-11-29T19:59:27Z",
    "matchday": {
     "current": 14,
     "total": 34,
-    "matches_played": 121,
+    "matches_played": 125,
     "matches_total": 306
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-11-29T01:03:46Z",
+   "model_as_of": "2026-11-29T19:59:26Z",
    "has_history": true
   },
   {
    "code": "PPL",
    "name": "Primeira Liga",
    "country": "Portugal",
-   "updated_at": "2026-11-29T11:45:42Z",
+   "updated_at": "2026-11-29T19:59:40Z",
    "matchday": {
     "current": 11,
     "total": 34,
-    "matches_played": 103,
+    "matches_played": 104,
     "matches_total": 306
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-11-29T11:45:41Z",
+   "model_as_of": "2026-11-29T19:59:39Z",
    "has_history": true
   }
  ]
