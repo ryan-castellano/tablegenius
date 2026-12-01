@@ -1,7 +1,7 @@
 {
  "league": "PL",
  "season": "2026-27",
- "updated_at": "2026-12-01T07:29:53Z",
+ "updated_at": "2026-12-01T20:45:59Z",
  "results_hash": "fd806c31b9cf78395d62509398590031369f2d00",
  "teams": [
   {
@@ -1350,17 +1350,23 @@
    "id": 560668,
    "utc_date": "2026-12-01T20:00:00Z",
    "matchday": 13,
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "home_id": 1076,
    "away_id": 349,
-   "home_goals": null,
-   "away_goals": null,
+   "home_goals": 0,
+   "away_goals": 0,
    "forecast": {
     "home": 0.4611,
     "draw": 0.2336,
     "away": 0.3053,
     "xg_home": 1.83,
     "xg_away": 1.44
+   },
+   "market": {
+    "home": 0.3943,
+    "draw": 0.2716,
+    "away": 0.3342,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1378,6 +1384,12 @@
     "away": 0.1731,
     "xg_home": 1.82,
     "xg_away": 0.88
+   },
+   "market": {
+    "home": 0.7265,
+    "draw": 0.1714,
+    "away": 0.1021,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1395,6 +1407,12 @@
     "away": 0.3241,
     "xg_home": 1.28,
     "xg_away": 1.14
+   },
+   "market": {
+    "home": 0.2463,
+    "draw": 0.2689,
+    "away": 0.4849,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1412,6 +1430,12 @@
     "away": 0.2168,
     "xg_home": 1.99,
     "xg_away": 1.16
+   },
+   "market": {
+    "home": 0.6011,
+    "draw": 0.2152,
+    "away": 0.1838,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1429,6 +1453,12 @@
     "away": 0.2058,
     "xg_home": 1.85,
     "xg_away": 1.03
+   },
+   "market": {
+    "home": 0.5757,
+    "draw": 0.2267,
+    "away": 0.1976,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1446,6 +1476,12 @@
     "away": 0.284,
     "xg_home": 1.43,
     "xg_away": 1.1
+   },
+   "market": {
+    "home": 0.481,
+    "draw": 0.2577,
+    "away": 0.2613,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1463,6 +1499,12 @@
     "away": 0.424,
     "xg_home": 1.16,
     "xg_away": 1.43
+   },
+   "market": {
+    "home": 0.249,
+    "draw": 0.2608,
+    "away": 0.4902,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1480,6 +1522,12 @@
     "away": 0.2951,
     "xg_home": 1.77,
     "xg_away": 1.38
+   },
+   "market": {
+    "home": 0.4148,
+    "draw": 0.2467,
+    "away": 0.3385,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1497,6 +1545,12 @@
     "away": 0.3509,
     "xg_home": 1.5,
     "xg_away": 1.41
+   },
+   "market": {
+    "home": 0.4383,
+    "draw": 0.2644,
+    "away": 0.2973,
+    "source": "average of bookmakers"
    }
   },
   {
@@ -1514,6 +1568,12 @@
     "away": 0.3285,
     "xg_home": 1.35,
     "xg_away": 1.21
+   },
+   "market": {
+    "home": 0.5461,
+    "draw": 0.2464,
+    "away": 0.2075,
+    "source": "average of bookmakers"
    }
   },
   {
