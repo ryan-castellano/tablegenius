@@ -70,7 +70,7 @@
   "tied_title_playoff": false,
   "tied_relegation_playoff": false
  },
- "updated_at": "2026-12-04T17:50:54Z",
+ "updated_at": "2026-12-04T23:38:42Z",
  "source": "football-data.org",
  "matchday": {
   "current": 8,
@@ -137,7 +137,7 @@
  },
  "history": {
   "snapshots": 16,
-  "updated_at": "2026-12-04T17:50:54Z"
+  "updated_at": "2026-12-04T23:38:42Z"
  },
  "teams": [
   {
@@ -2203,7 +2203,48 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
-  "diffs": []
+  "totals_match": false,
+  "diffs": [
+   {
+    "team": "Deportivo Alavés",
+    "issue": "totals differ",
+    "ours": [
+     14,
+     19,
+     1
+    ],
+    "api": [
+     15,
+     20,
+     1
+    ]
+   },
+   {
+    "team": "Real Racing Club de Santander",
+    "issue": "position differs (tiebreak)",
+    "ours": 7,
+    "api": 8
+   },
+   {
+    "team": "Athletic Club",
+    "issue": "position differs (tiebreak)",
+    "ours": 8,
+    "api": 9
+   },
+   {
+    "team": "RCD Espanyol de Barcelona",
+    "issue": "totals differ",
+    "ours": [
+     14,
+     16,
+     0
+    ],
+    "api": [
+     15,
+     17,
+     0
+    ]
+   }
+  ]
  }
 }

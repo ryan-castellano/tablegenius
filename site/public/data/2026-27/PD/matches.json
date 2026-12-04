@@ -1,7 +1,7 @@
 {
  "league": "PD",
  "season": "2026-27",
- "updated_at": "2026-12-04T17:50:54Z",
+ "updated_at": "2026-12-04T23:38:42Z",
  "results_hash": "10fa16d1bf04707d6c4f84358b42662265596045",
  "teams": [
   {
@@ -2042,6 +2042,23 @@
    }
   },
   {
+   "id": 564789,
+   "utc_date": "2026-12-20T00:00:00Z",
+   "matchday": 17,
+   "status": "SCHEDULED",
+   "home_id": 82,
+   "away_id": 88,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.4095,
+    "draw": 0.2988,
+    "away": 0.2916,
+    "xg_home": 1.19,
+    "xg_away": 0.95
+   }
+  },
+  {
    "id": 564795,
    "utc_date": "2026-12-20T13:00:00Z",
    "matchday": 17,
@@ -2073,23 +2090,6 @@
     "away": 0.4372,
     "xg_home": 1.13,
     "xg_away": 1.44
-   }
-  },
-  {
-   "id": 564789,
-   "utc_date": "2026-12-20T17:30:00Z",
-   "matchday": 17,
-   "status": "TIMED",
-   "home_id": 82,
-   "away_id": 88,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.4095,
-    "draw": 0.2988,
-    "away": 0.2916,
-    "xg_home": 1.19,
-    "xg_away": 0.95
    }
   },
   {
