@@ -1,8 +1,8 @@
 {
  "league": "DED",
  "season": "2026-27",
- "updated_at": "2026-12-06T19:55:15Z",
- "results_hash": "ba385bf4c19ecf16f96bddfa3f318052dcf39b1b",
+ "updated_at": "2026-12-07T01:46:00Z",
+ "results_hash": "8a71cb7bb41fa3538269947bf7572de4552cebec",
  "teams": [
   {
    "id": 1909,
@@ -1406,178 +1406,57 @@
    "id": 558816,
    "utc_date": "2026-12-05T15:30:00Z",
    "matchday": 15,
-   "status": "TIMED",
+   "status": "FINISHED",
    "home_id": 672,
    "away_id": 675,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.0985,
-    "draw": 0.1434,
-    "away": 0.7581,
-    "xg_home": 0.98,
-    "xg_away": 2.93
-   },
-   "market": {
-    "home": 0.0824,
-    "draw": 0.1295,
-    "away": 0.788,
-    "source": "average of bookmakers"
-   }
+   "home_goals": 1,
+   "away_goals": 0
   },
   {
    "id": 558817,
    "utc_date": "2026-12-05T17:45:00Z",
    "matchday": 15,
-   "status": "TIMED",
+   "status": "FINISHED",
    "home_id": 6806,
    "away_id": 1915,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.2879,
-    "draw": 0.2314,
-    "away": 0.4806,
-    "xg_home": 1.42,
-    "xg_away": 1.89
-   },
-   "market": {
-    "home": 0.2998,
-    "draw": 0.2401,
-    "away": 0.4601,
-    "source": "average of bookmakers"
-   }
+   "home_goals": 0,
+   "away_goals": 3
   },
   {
    "id": 558814,
    "utc_date": "2026-12-05T19:00:00Z",
    "matchday": 15,
-   "status": "TIMED",
+   "status": "FINISHED",
    "home_id": 682,
    "away_id": 674,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.2548,
-    "draw": 0.2009,
-    "away": 0.5443,
-    "xg_home": 1.59,
-    "xg_away": 2.37
-   },
-   "market": {
-    "home": 0.3363,
-    "draw": 0.2436,
-    "away": 0.42,
-    "source": "average of bookmakers"
-   }
+   "home_goals": 1,
+   "away_goals": 2
   },
   {
    "id": 558813,
    "utc_date": "2026-12-05T20:00:00Z",
    "matchday": 15,
-   "status": "TIMED",
+   "status": "FINISHED",
    "home_id": 1920,
    "away_id": 684,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.4569,
-    "draw": 0.2516,
-    "away": 0.2915,
-    "xg_home": 1.67,
-    "xg_away": 1.28
-   },
-   "market": {
-    "home": 0.4366,
-    "draw": 0.2634,
-    "away": 0.3,
-    "source": "average of bookmakers"
-   }
-  },
-  {
-   "id": 558815,
-   "utc_date": "2026-12-06T11:15:00Z",
-   "matchday": 15,
-   "status": "TIMED",
-   "home_id": 673,
-   "away_id": 1909,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.5552,
-    "draw": 0.199,
-    "away": 0.2458,
-    "xg_home": 2.39,
-    "xg_away": 1.55
-   },
-   "market": {
-    "home": 0.6034,
-    "draw": 0.2042,
-    "away": 0.1924,
-    "source": "average of bookmakers"
-   }
-  },
-  {
-   "id": 558811,
-   "utc_date": "2026-12-06T13:30:00Z",
-   "matchday": 15,
-   "status": "TIMED",
-   "home_id": 678,
-   "away_id": 676,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.6077,
-    "draw": 0.2059,
-    "away": 0.1864,
-    "xg_home": 2.25,
-    "xg_away": 1.18
-   },
-   "market": {
-    "home": 0.709,
-    "draw": 0.1632,
-    "away": 0.1278,
-    "source": "average of bookmakers"
-   }
-  },
-  {
-   "id": 558818,
-   "utc_date": "2026-12-06T13:30:00Z",
-   "matchday": 15,
-   "status": "TIMED",
-   "home_id": 718,
-   "away_id": 666,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.2622,
-    "draw": 0.2334,
-    "away": 0.5044,
-    "xg_home": 1.31,
-    "xg_away": 1.9
-   },
-   "market": {
-    "home": 0.1968,
-    "draw": 0.2088,
-    "away": 0.5943,
-    "source": "average of bookmakers"
-   }
+   "home_goals": 0,
+   "away_goals": 0
   },
   {
    "id": 558810,
-   "utc_date": "2026-12-06T15:45:00Z",
+   "utc_date": "2026-12-06T00:00:00Z",
    "matchday": 15,
-   "status": "TIMED",
+   "status": "POSTPONED",
    "home_id": 680,
    "away_id": 670,
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.36,
-    "draw": 0.2385,
-    "away": 0.4015,
-    "xg_home": 1.59,
-    "xg_away": 1.69
+    "home": 0.3649,
+    "draw": 0.2312,
+    "away": 0.4039,
+    "xg_home": 1.64,
+    "xg_away": 1.74
    },
    "market": {
     "home": 0.3999,
@@ -1585,6 +1464,36 @@
     "away": 0.3373,
     "source": "average of bookmakers"
    }
+  },
+  {
+   "id": 558815,
+   "utc_date": "2026-12-06T11:15:00Z",
+   "matchday": 15,
+   "status": "FINISHED",
+   "home_id": 673,
+   "away_id": 1909,
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "id": 558811,
+   "utc_date": "2026-12-06T13:30:00Z",
+   "matchday": 15,
+   "status": "FINISHED",
+   "home_id": 678,
+   "away_id": 676,
+   "home_goals": 4,
+   "away_goals": 0
+  },
+  {
+   "id": 558818,
+   "utc_date": "2026-12-06T13:30:00Z",
+   "matchday": 15,
+   "status": "FINISHED",
+   "home_id": 718,
+   "away_id": 666,
+   "home_goals": 3,
+   "away_goals": 2
   },
   {
    "id": 558804,
@@ -1596,11 +1505,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4832,
-    "draw": 0.2337,
-    "away": 0.2831,
-    "xg_home": 1.89,
-    "xg_away": 1.41
+    "home": 0.4703,
+    "draw": 0.2363,
+    "away": 0.2934,
+    "xg_home": 1.83,
+    "xg_away": 1.4
    }
   },
   {
@@ -1613,11 +1522,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4885,
-    "draw": 0.2338,
-    "away": 0.2776,
-    "xg_home": 1.88,
-    "xg_away": 1.37
+    "home": 0.5014,
+    "draw": 0.2269,
+    "away": 0.2717,
+    "xg_home": 1.96,
+    "xg_away": 1.39
    }
   },
   {
@@ -1630,11 +1539,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3906,
-    "draw": 0.2521,
-    "away": 0.3572,
-    "xg_home": 1.55,
-    "xg_away": 1.47
+    "home": 0.3944,
+    "draw": 0.2477,
+    "away": 0.3579,
+    "xg_home": 1.57,
+    "xg_away": 1.48
    }
   },
   {
@@ -1647,11 +1556,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.784,
-    "draw": 0.1237,
-    "away": 0.0923,
-    "xg_home": 3.36,
-    "xg_away": 1.13
+    "home": 0.7706,
+    "draw": 0.1306,
+    "away": 0.0988,
+    "xg_home": 3.21,
+    "xg_away": 1.11
    }
   },
   {
@@ -1664,11 +1573,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2669,
-    "draw": 0.2182,
-    "away": 0.5149,
+    "home": 0.2727,
+    "draw": 0.2196,
+    "away": 0.5077,
     "xg_home": 1.47,
-    "xg_away": 2.1
+    "xg_away": 2.06
    }
   },
   {
@@ -1681,11 +1590,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3077,
-    "draw": 0.2341,
-    "away": 0.4582,
-    "xg_home": 1.45,
-    "xg_away": 1.82
+    "home": 0.3244,
+    "draw": 0.2332,
+    "away": 0.4424,
+    "xg_home": 1.51,
+    "xg_away": 1.8
    }
   },
   {
@@ -1698,11 +1607,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4691,
-    "draw": 0.2351,
-    "away": 0.2958,
-    "xg_home": 1.86,
-    "xg_away": 1.44
+    "home": 0.4622,
+    "draw": 0.2377,
+    "away": 0.3001,
+    "xg_home": 1.79,
+    "xg_away": 1.4
    }
   },
   {
@@ -1715,11 +1624,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6975,
-    "draw": 0.1609,
-    "away": 0.1416,
-    "xg_home": 2.85,
-    "xg_away": 1.23
+    "home": 0.7018,
+    "draw": 0.1607,
+    "away": 0.1375,
+    "xg_home": 2.82,
+    "xg_away": 1.18
    }
   },
   {
@@ -1732,11 +1641,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6168,
-    "draw": 0.2067,
-    "away": 0.1765,
-    "xg_home": 2.19,
-    "xg_away": 1.07
+    "home": 0.6117,
+    "draw": 0.2096,
+    "away": 0.1787,
+    "xg_home": 2.15,
+    "xg_away": 1.06
    }
   },
   {
@@ -1749,11 +1658,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.279,
-    "draw": 0.2409,
-    "away": 0.4802,
-    "xg_home": 1.32,
-    "xg_away": 1.8
+    "home": 0.278,
+    "draw": 0.2405,
+    "away": 0.4816,
+    "xg_home": 1.31,
+    "xg_away": 1.79
    }
   },
   {
@@ -1766,11 +1675,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4671,
-    "draw": 0.2456,
-    "away": 0.2873,
-    "xg_home": 1.72,
-    "xg_away": 1.3
+    "home": 0.4723,
+    "draw": 0.249,
+    "away": 0.2787,
+    "xg_home": 1.69,
+    "xg_away": 1.24
    }
   },
   {
@@ -1783,11 +1692,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3898,
-    "draw": 0.2381,
-    "away": 0.372,
-    "xg_home": 1.69,
-    "xg_away": 1.65
+    "home": 0.3782,
+    "draw": 0.2336,
+    "away": 0.3882,
+    "xg_home": 1.7,
+    "xg_away": 1.72
    }
   },
   {
@@ -1800,11 +1709,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6157,
-    "draw": 0.194,
-    "away": 0.1903,
-    "xg_home": 2.39,
-    "xg_away": 1.26
+    "home": 0.6328,
+    "draw": 0.187,
+    "away": 0.1802,
+    "xg_home": 2.48,
+    "xg_away": 1.25
    }
   },
   {
@@ -1817,11 +1726,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3807,
-    "draw": 0.2111,
-    "away": 0.4082,
-    "xg_home": 1.97,
-    "xg_away": 2.04
+    "home": 0.3907,
+    "draw": 0.2131,
+    "away": 0.3963,
+    "xg_home": 1.94,
+    "xg_away": 1.96
    }
   },
   {
@@ -1834,11 +1743,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4414,
-    "draw": 0.2345,
-    "away": 0.324,
+    "home": 0.4424,
+    "draw": 0.2344,
+    "away": 0.3233,
     "xg_home": 1.81,
-    "xg_away": 1.53
+    "xg_away": 1.52
    }
   },
   {
@@ -1851,11 +1760,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2386,
-    "draw": 0.2281,
-    "away": 0.5334,
-    "xg_home": 1.25,
-    "xg_away": 1.97
+    "home": 0.2332,
+    "draw": 0.2201,
+    "away": 0.5467,
+    "xg_home": 1.27,
+    "xg_away": 2.05
    }
   },
   {
@@ -1868,11 +1777,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.8102,
-    "draw": 0.1136,
-    "away": 0.0762,
-    "xg_home": 3.45,
-    "xg_away": 1.04
+    "home": 0.8061,
+    "draw": 0.1152,
+    "away": 0.0787,
+    "xg_home": 3.39,
+    "xg_away": 1.03
    }
   },
   {
@@ -1885,11 +1794,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6133,
-    "draw": 0.2139,
-    "away": 0.1728,
-    "xg_home": 2.1,
-    "xg_away": 1.02
+    "home": 0.6009,
+    "draw": 0.22,
+    "away": 0.1791,
+    "xg_home": 2.01,
+    "xg_away": 1.0
    }
   },
   {
@@ -1902,11 +1811,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3854,
-    "draw": 0.248,
-    "away": 0.3666,
-    "xg_home": 1.57,
-    "xg_away": 1.53
+    "home": 0.392,
+    "draw": 0.244,
+    "away": 0.364,
+    "xg_home": 1.61,
+    "xg_away": 1.54
    }
   },
   {
@@ -1919,10 +1828,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3277,
-    "draw": 0.2392,
-    "away": 0.433,
-    "xg_home": 1.52,
+    "home": 0.3366,
+    "draw": 0.2354,
+    "away": 0.428,
+    "xg_home": 1.56,
     "xg_away": 1.77
    }
   },
@@ -1936,11 +1845,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.0977,
-    "draw": 0.1584,
-    "away": 0.7439,
+    "home": 0.0968,
+    "draw": 0.1569,
+    "away": 0.7463,
     "xg_home": 0.84,
-    "xg_away": 2.64
+    "xg_away": 2.63
    }
   },
   {
@@ -1953,11 +1862,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4632,
-    "draw": 0.2448,
-    "away": 0.292,
-    "xg_home": 1.75,
-    "xg_away": 1.34
+    "home": 0.4576,
+    "draw": 0.2461,
+    "away": 0.2963,
+    "xg_home": 1.71,
+    "xg_away": 1.33
    }
   },
   {
@@ -1970,11 +1879,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5655,
-    "draw": 0.1897,
-    "away": 0.2448,
-    "xg_home": 2.54,
-    "xg_away": 1.65
+    "home": 0.5675,
+    "draw": 0.1924,
+    "away": 0.2401,
+    "xg_home": 2.49,
+    "xg_away": 1.57
    }
   },
   {
@@ -1987,11 +1896,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3359,
-    "draw": 0.2004,
-    "away": 0.4637,
-    "xg_home": 1.97,
-    "xg_away": 2.32
+    "home": 0.338,
+    "draw": 0.203,
+    "away": 0.459,
+    "xg_home": 1.94,
+    "xg_away": 2.27
    }
   },
   {
@@ -2004,11 +1913,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3552,
-    "draw": 0.2367,
-    "away": 0.4081,
-    "xg_home": 1.58,
-    "xg_away": 1.71
+    "home": 0.348,
+    "draw": 0.2358,
+    "away": 0.4161,
+    "xg_home": 1.56,
+    "xg_away": 1.72
    }
   },
   {
@@ -2021,11 +1930,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4472,
-    "draw": 0.2343,
-    "away": 0.3185,
-    "xg_home": 1.84,
-    "xg_away": 1.52
+    "home": 0.447,
+    "draw": 0.2297,
+    "away": 0.3232,
+    "xg_home": 1.87,
+    "xg_away": 1.56
    }
   },
   {
@@ -2038,11 +1947,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5642,
-    "draw": 0.2223,
-    "away": 0.2135,
-    "xg_home": 2.03,
-    "xg_away": 1.16
+    "home": 0.578,
+    "draw": 0.2179,
+    "away": 0.2041,
+    "xg_home": 2.07,
+    "xg_away": 1.15
    }
   },
   {
@@ -2055,11 +1964,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3253,
-    "draw": 0.2377,
-    "away": 0.437,
-    "xg_home": 1.5,
-    "xg_away": 1.78
+    "home": 0.325,
+    "draw": 0.2398,
+    "away": 0.4351,
+    "xg_home": 1.47,
+    "xg_away": 1.73
    }
   },
   {
@@ -2072,11 +1981,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2136,
-    "draw": 0.2088,
-    "away": 0.5776,
-    "xg_home": 1.3,
-    "xg_away": 2.23
+    "home": 0.2198,
+    "draw": 0.2081,
+    "away": 0.572,
+    "xg_home": 1.32,
+    "xg_away": 2.22
    }
   },
   {
@@ -2089,11 +1998,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3852,
-    "draw": 0.2436,
-    "away": 0.3712,
-    "xg_home": 1.61,
-    "xg_away": 1.58
+    "home": 0.3887,
+    "draw": 0.2399,
+    "away": 0.3714,
+    "xg_home": 1.64,
+    "xg_away": 1.6
    }
   },
   {
@@ -2106,11 +2015,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1479,
-    "draw": 0.1643,
-    "away": 0.6879,
-    "xg_home": 1.27,
-    "xg_away": 2.81
+    "home": 0.1617,
+    "draw": 0.1759,
+    "away": 0.6623,
+    "xg_home": 1.24,
+    "xg_away": 2.62
    }
   },
   {
@@ -2123,11 +2032,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.285,
-    "draw": 0.2326,
-    "away": 0.4824,
-    "xg_home": 1.42,
-    "xg_away": 1.9
+    "home": 0.2848,
+    "draw": 0.2277,
+    "away": 0.4875,
+    "xg_home": 1.45,
+    "xg_away": 1.94
    }
   },
   {
@@ -2140,10 +2049,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3209,
-    "draw": 0.2397,
-    "away": 0.4394,
-    "xg_home": 1.48,
+    "home": 0.3253,
+    "draw": 0.2381,
+    "away": 0.4366,
+    "xg_home": 1.49,
     "xg_away": 1.76
    }
   },
@@ -2157,11 +2066,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6053,
-    "draw": 0.2102,
-    "away": 0.1846,
-    "xg_home": 2.16,
-    "xg_away": 1.11
+    "home": 0.6246,
+    "draw": 0.2025,
+    "away": 0.1729,
+    "xg_home": 2.23,
+    "xg_away": 1.08
    }
   },
   {
@@ -2174,11 +2083,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6535,
-    "draw": 0.1742,
-    "away": 0.1723,
-    "xg_home": 2.74,
-    "xg_away": 1.34
+    "home": 0.6442,
+    "draw": 0.1772,
+    "away": 0.1785,
+    "xg_home": 2.65,
+    "xg_away": 1.32
    }
   },
   {
@@ -2191,11 +2100,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4029,
-    "draw": 0.2534,
-    "away": 0.3437,
-    "xg_home": 1.57,
-    "xg_away": 1.43
+    "home": 0.3955,
+    "draw": 0.2548,
+    "away": 0.3497,
+    "xg_home": 1.52,
+    "xg_away": 1.41
    }
   },
   {
@@ -2208,11 +2117,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6523,
-    "draw": 0.1966,
-    "away": 0.1511,
+    "home": 0.6597,
+    "draw": 0.1945,
+    "away": 0.1457,
     "xg_home": 2.28,
-    "xg_away": 0.99
+    "xg_away": 0.96
    }
   },
   {
@@ -2225,11 +2134,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6921,
-    "draw": 0.1729,
-    "away": 0.1349,
-    "xg_home": 2.59,
-    "xg_away": 1.06
+    "home": 0.6903,
+    "draw": 0.1739,
+    "away": 0.1359,
+    "xg_home": 2.56,
+    "xg_away": 1.05
    }
   },
   {
@@ -2242,11 +2151,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5256,
-    "draw": 0.2364,
-    "away": 0.238,
-    "xg_home": 1.88,
-    "xg_away": 1.19
+    "home": 0.5184,
+    "draw": 0.2342,
+    "away": 0.2475,
+    "xg_home": 1.87,
+    "xg_away": 1.22
    }
   },
   {
@@ -2259,11 +2168,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.8504,
-    "draw": 0.0898,
-    "away": 0.0598,
-    "xg_home": 3.96,
-    "xg_away": 1.07
+    "home": 0.8519,
+    "draw": 0.0888,
+    "away": 0.0593,
+    "xg_home": 3.99,
+    "xg_away": 1.08
    }
   },
   {
@@ -2276,11 +2185,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4925,
-    "draw": 0.203,
-    "away": 0.3045,
-    "xg_home": 2.31,
-    "xg_away": 1.79
+    "home": 0.4915,
+    "draw": 0.2016,
+    "away": 0.3069,
+    "xg_home": 2.28,
+    "xg_away": 1.78
    }
   },
   {
@@ -2293,11 +2202,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.7248,
-    "draw": 0.1619,
-    "away": 0.1133,
-    "xg_home": 2.69,
-    "xg_away": 0.98
+    "home": 0.7237,
+    "draw": 0.1618,
+    "away": 0.1145,
+    "xg_home": 2.66,
+    "xg_away": 0.97
    }
   },
   {
@@ -2310,11 +2219,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3278,
-    "draw": 0.241,
-    "away": 0.4313,
-    "xg_home": 1.48,
-    "xg_away": 1.73
+    "home": 0.333,
+    "draw": 0.24,
+    "away": 0.4269,
+    "xg_home": 1.49,
+    "xg_away": 1.71
    }
   },
   {
@@ -2327,11 +2236,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5127,
-    "draw": 0.2258,
-    "away": 0.2614,
-    "xg_home": 2.02,
-    "xg_away": 1.39
+    "home": 0.5264,
+    "draw": 0.2215,
+    "away": 0.252,
+    "xg_home": 2.05,
+    "xg_away": 1.36
    }
   },
   {
@@ -2344,11 +2253,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5026,
-    "draw": 0.2262,
-    "away": 0.2713,
-    "xg_home": 1.99,
-    "xg_away": 1.42
+    "home": 0.5051,
+    "draw": 0.2198,
+    "away": 0.2751,
+    "xg_home": 2.05,
+    "xg_away": 1.47
    }
   },
   {
@@ -2361,11 +2270,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3802,
-    "draw": 0.246,
-    "away": 0.3739,
-    "xg_home": 1.56,
-    "xg_away": 1.54
+    "home": 0.3754,
+    "draw": 0.2487,
+    "away": 0.3759,
+    "xg_home": 1.53,
+    "xg_away": 1.52
    }
   },
   {
@@ -2378,11 +2287,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3201,
-    "draw": 0.2291,
-    "away": 0.4508,
-    "xg_home": 1.56,
-    "xg_away": 1.88
+    "home": 0.3182,
+    "draw": 0.2202,
+    "away": 0.4616,
+    "xg_home": 1.61,
+    "xg_away": 1.99
    }
   },
   {
@@ -2395,11 +2304,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.0526,
-    "draw": 0.0866,
-    "away": 0.8608,
-    "xg_home": 0.96,
-    "xg_away": 3.89
+    "home": 0.0585,
+    "draw": 0.0943,
+    "away": 0.8472,
+    "xg_home": 0.98,
+    "xg_away": 3.73
    }
   },
   {
@@ -2412,11 +2321,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3733,
-    "draw": 0.2576,
-    "away": 0.3691,
-    "xg_home": 1.47,
-    "xg_away": 1.46
+    "home": 0.3664,
+    "draw": 0.2607,
+    "away": 0.3729,
+    "xg_home": 1.4,
+    "xg_away": 1.42
    }
   },
   {
@@ -2429,11 +2338,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2888,
-    "draw": 0.2483,
-    "away": 0.463,
+    "home": 0.2882,
+    "draw": 0.2445,
+    "away": 0.4673,
     "xg_home": 1.3,
-    "xg_away": 1.71
+    "xg_away": 1.72
    }
   },
   {
@@ -2446,11 +2355,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6683,
-    "draw": 0.1699,
-    "away": 0.1619,
-    "xg_home": 2.74,
-    "xg_away": 1.3
+    "home": 0.6578,
+    "draw": 0.1756,
+    "away": 0.1666,
+    "xg_home": 2.67,
+    "xg_away": 1.27
    }
   },
   {
@@ -2463,11 +2372,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3488,
-    "draw": 0.2347,
-    "away": 0.4165,
-    "xg_home": 1.62,
-    "xg_away": 1.78
+    "home": 0.3572,
+    "draw": 0.2382,
+    "away": 0.4046,
+    "xg_home": 1.59,
+    "xg_away": 1.71
    }
   },
   {
@@ -2480,11 +2389,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3817,
-    "draw": 0.2361,
-    "away": 0.3822,
-    "xg_home": 1.69,
-    "xg_away": 1.69
+    "home": 0.3733,
+    "draw": 0.2354,
+    "away": 0.3912,
+    "xg_home": 1.66,
+    "xg_away": 1.7
    }
   },
   {
@@ -2497,11 +2406,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6667,
-    "draw": 0.1916,
-    "away": 0.1417,
-    "xg_home": 2.33,
-    "xg_away": 0.97
+    "home": 0.6689,
+    "draw": 0.1896,
+    "away": 0.1414,
+    "xg_home": 2.34,
+    "xg_away": 0.98
    }
   },
   {
@@ -2514,11 +2423,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3231,
-    "draw": 0.2483,
-    "away": 0.4286,
-    "xg_home": 1.41,
-    "xg_away": 1.66
+    "home": 0.3239,
+    "draw": 0.2473,
+    "away": 0.4288,
+    "xg_home": 1.4,
+    "xg_away": 1.65
    }
   },
   {
@@ -2531,11 +2440,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5048,
-    "draw": 0.2303,
-    "away": 0.2648,
+    "home": 0.5159,
+    "draw": 0.2299,
+    "away": 0.2542,
     "xg_home": 1.92,
-    "xg_away": 1.33
+    "xg_away": 1.27
    }
   },
   {
@@ -2548,10 +2457,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5683,
-    "draw": 0.2036,
-    "away": 0.2281,
-    "xg_home": 2.3,
+    "home": 0.5534,
+    "draw": 0.2091,
+    "away": 0.2375,
+    "xg_home": 2.23,
     "xg_away": 1.41
    }
   },
@@ -2565,11 +2474,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3758,
-    "draw": 0.2055,
-    "away": 0.4188,
+    "home": 0.3914,
+    "draw": 0.2056,
+    "away": 0.403,
     "xg_home": 2.06,
-    "xg_away": 2.17
+    "xg_away": 2.1
    }
   },
   {
@@ -2582,10 +2491,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5703,
-    "draw": 0.1978,
-    "away": 0.2319,
-    "xg_home": 2.41,
+    "home": 0.5688,
+    "draw": 0.1981,
+    "away": 0.2331,
+    "xg_home": 2.39,
     "xg_away": 1.49
    }
   },
@@ -2599,11 +2508,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3367,
-    "draw": 0.2429,
-    "away": 0.4204,
-    "xg_home": 1.5,
-    "xg_away": 1.7
+    "home": 0.3346,
+    "draw": 0.2451,
+    "away": 0.4203,
+    "xg_home": 1.46,
+    "xg_away": 1.66
    }
   },
   {
@@ -2616,10 +2525,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4968,
-    "draw": 0.2351,
-    "away": 0.2681,
-    "xg_home": 1.88,
+    "home": 0.5097,
+    "draw": 0.2272,
+    "away": 0.2632,
+    "xg_home": 1.94,
     "xg_away": 1.33
    }
   },
@@ -2633,11 +2542,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2036,
-    "draw": 0.2245,
-    "away": 0.5719,
-    "xg_home": 1.12,
-    "xg_away": 2.01
+    "home": 0.1956,
+    "draw": 0.216,
+    "away": 0.5883,
+    "xg_home": 1.11,
+    "xg_away": 2.08
    }
   },
   {
@@ -2650,11 +2559,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2784,
-    "draw": 0.2381,
-    "away": 0.4835,
-    "xg_home": 1.31,
-    "xg_away": 1.81
+    "home": 0.2883,
+    "draw": 0.2426,
+    "away": 0.4691,
+    "xg_home": 1.33,
+    "xg_away": 1.76
    }
   },
   {
@@ -2667,11 +2576,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5751,
-    "draw": 0.2115,
-    "away": 0.2135,
-    "xg_home": 2.16,
-    "xg_away": 1.24
+    "home": 0.5874,
+    "draw": 0.2097,
+    "away": 0.2029,
+    "xg_home": 2.18,
+    "xg_away": 1.21
    }
   },
   {
@@ -2684,11 +2593,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6624,
-    "draw": 0.1806,
-    "away": 0.1569,
-    "xg_home": 2.53,
-    "xg_away": 1.15
+    "home": 0.6496,
+    "draw": 0.1881,
+    "away": 0.1623,
+    "xg_home": 2.43,
+    "xg_away": 1.13
    }
   },
   {
@@ -2701,11 +2610,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5804,
-    "draw": 0.2015,
-    "away": 0.2182,
-    "xg_home": 2.32,
-    "xg_away": 1.36
+    "home": 0.5858,
+    "draw": 0.1953,
+    "away": 0.2189,
+    "xg_home": 2.41,
+    "xg_away": 1.42
    }
   },
   {
@@ -2718,11 +2627,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5534,
-    "draw": 0.2294,
-    "away": 0.2172,
-    "xg_home": 1.95,
-    "xg_away": 1.14
+    "home": 0.5429,
+    "draw": 0.238,
+    "away": 0.2191,
+    "xg_home": 1.84,
+    "xg_away": 1.08
    }
   },
   {
@@ -2735,10 +2644,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.7099,
-    "draw": 0.1725,
-    "away": 0.1176,
-    "xg_home": 2.52,
+    "home": 0.7124,
+    "draw": 0.1707,
+    "away": 0.117,
+    "xg_home": 2.54,
     "xg_away": 0.92
    }
   },
@@ -2752,11 +2661,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3322,
-    "draw": 0.2464,
-    "away": 0.4214,
-    "xg_home": 1.45,
-    "xg_away": 1.67
+    "home": 0.3359,
+    "draw": 0.2442,
+    "away": 0.4199,
+    "xg_home": 1.46,
+    "xg_away": 1.65
    }
   },
   {
@@ -2769,11 +2678,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6262,
-    "draw": 0.2024,
-    "away": 0.1714,
-    "xg_home": 2.26,
-    "xg_away": 1.09
+    "home": 0.6437,
+    "draw": 0.1925,
+    "away": 0.1638,
+    "xg_home": 2.35,
+    "xg_away": 1.1
    }
   },
   {
@@ -2786,11 +2695,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.8267,
-    "draw": 0.0942,
-    "away": 0.079,
-    "xg_home": 4.22,
-    "xg_away": 1.41
+    "home": 0.8097,
+    "draw": 0.1031,
+    "away": 0.0872,
+    "xg_home": 4.0,
+    "xg_away": 1.38
    }
   },
   {
@@ -2803,11 +2712,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6335,
-    "draw": 0.2041,
-    "away": 0.1624,
-    "xg_home": 2.22,
-    "xg_away": 1.03
+    "home": 0.6382,
+    "draw": 0.1986,
+    "away": 0.1632,
+    "xg_home": 2.26,
+    "xg_away": 1.04
    }
   },
   {
@@ -2820,11 +2729,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.116,
-    "draw": 0.1417,
-    "away": 0.7423,
-    "xg_home": 1.21,
-    "xg_away": 3.12
+    "home": 0.1233,
+    "draw": 0.1454,
+    "away": 0.7314,
+    "xg_home": 1.22,
+    "xg_away": 3.06
    }
   },
   {
@@ -2837,11 +2746,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3829,
-    "draw": 0.2405,
-    "away": 0.3767,
-    "xg_home": 1.64,
-    "xg_away": 1.63
+    "home": 0.391,
+    "draw": 0.2429,
+    "away": 0.3661,
+    "xg_home": 1.62,
+    "xg_away": 1.56
    }
   },
   {
@@ -2854,11 +2763,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4761,
-    "draw": 0.2148,
-    "away": 0.309,
-    "xg_home": 2.14,
-    "xg_away": 1.68
+    "home": 0.484,
+    "draw": 0.2155,
+    "away": 0.3005,
+    "xg_home": 2.08,
+    "xg_away": 1.61
    }
   },
   {
@@ -2871,11 +2780,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3172,
-    "draw": 0.2465,
-    "away": 0.4363,
+    "home": 0.3112,
+    "draw": 0.2415,
+    "away": 0.4473,
     "xg_home": 1.41,
-    "xg_away": 1.69
+    "xg_away": 1.74
    }
   },
   {
@@ -2888,11 +2797,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1796,
-    "draw": 0.2025,
-    "away": 0.6179,
-    "xg_home": 1.13,
-    "xg_away": 2.27
+    "home": 0.1811,
+    "draw": 0.1975,
+    "away": 0.6214,
+    "xg_home": 1.15,
+    "xg_away": 2.32
    }
   },
   {
@@ -2905,11 +2814,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.442,
-    "draw": 0.2363,
-    "away": 0.3216,
-    "xg_home": 1.8,
-    "xg_away": 1.51
+    "home": 0.466,
+    "draw": 0.233,
+    "away": 0.301,
+    "xg_home": 1.85,
+    "xg_away": 1.45
    }
   },
   {
@@ -2922,11 +2831,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1996,
-    "draw": 0.2123,
-    "away": 0.5881,
-    "xg_home": 1.17,
-    "xg_away": 2.15
+    "home": 0.2113,
+    "draw": 0.2163,
+    "away": 0.5724,
+    "xg_home": 1.19,
+    "xg_away": 2.1
    }
   },
   {
@@ -2939,11 +2848,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3686,
-    "draw": 0.2424,
-    "away": 0.389,
+    "home": 0.3843,
+    "draw": 0.243,
+    "away": 0.3727,
     "xg_home": 1.61,
-    "xg_away": 1.65
+    "xg_away": 1.58
    }
   },
   {
@@ -2956,10 +2865,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3869,
-    "draw": 0.2416,
-    "away": 0.3714,
-    "xg_home": 1.64,
+    "home": 0.3933,
+    "draw": 0.2392,
+    "away": 0.3676,
+    "xg_home": 1.66,
     "xg_away": 1.6
    }
   },
@@ -2973,11 +2882,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4818,
-    "draw": 0.2447,
-    "away": 0.2735,
-    "xg_home": 1.77,
-    "xg_away": 1.28
+    "home": 0.4785,
+    "draw": 0.2451,
+    "away": 0.2764,
+    "xg_home": 1.73,
+    "xg_away": 1.26
    }
   },
   {
@@ -2990,11 +2899,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5589,
-    "draw": 0.2132,
-    "away": 0.2278,
-    "xg_home": 2.17,
-    "xg_away": 1.32
+    "home": 0.5471,
+    "draw": 0.2158,
+    "away": 0.2371,
+    "xg_home": 2.12,
+    "xg_away": 1.34
    }
   },
   {
@@ -3007,11 +2916,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4716,
-    "draw": 0.2362,
-    "away": 0.2922,
-    "xg_home": 1.85,
-    "xg_away": 1.42
+    "home": 0.4849,
+    "draw": 0.2257,
+    "away": 0.2894,
+    "xg_home": 1.94,
+    "xg_away": 1.45
    }
   },
   {
@@ -3024,11 +2933,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.7449,
-    "draw": 0.1359,
-    "away": 0.1192,
-    "xg_home": 3.32,
-    "xg_away": 1.35
+    "home": 0.7488,
+    "draw": 0.1325,
+    "away": 0.1186,
+    "xg_home": 3.36,
+    "xg_away": 1.36
    }
   },
   {
@@ -3041,11 +2950,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1626,
-    "draw": 0.1928,
-    "away": 0.6446,
-    "xg_home": 1.08,
-    "xg_away": 2.34
+    "home": 0.1507,
+    "draw": 0.1846,
+    "away": 0.6647,
+    "xg_home": 1.07,
+    "xg_away": 2.44
    }
   },
   {
@@ -3058,11 +2967,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4811,
-    "draw": 0.235,
-    "away": 0.284,
-    "xg_home": 1.86,
-    "xg_away": 1.38
+    "home": 0.4734,
+    "draw": 0.2373,
+    "away": 0.2894,
+    "xg_home": 1.81,
+    "xg_away": 1.36
    }
   },
   {
@@ -3075,11 +2984,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5768,
-    "draw": 0.223,
-    "away": 0.2002,
-    "xg_home": 2.02,
-    "xg_away": 1.1
+    "home": 0.5665,
+    "draw": 0.2244,
+    "away": 0.2091,
+    "xg_home": 1.99,
+    "xg_away": 1.12
    }
   },
   {
@@ -3092,11 +3001,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3312,
-    "draw": 0.2433,
-    "away": 0.4255,
-    "xg_home": 1.48,
-    "xg_away": 1.7
+    "home": 0.3302,
+    "draw": 0.2481,
+    "away": 0.4217,
+    "xg_home": 1.42,
+    "xg_away": 1.63
    }
   },
   {
@@ -3109,11 +3018,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.398,
-    "draw": 0.2147,
-    "away": 0.3873,
-    "xg_home": 1.95,
-    "xg_away": 1.93
+    "home": 0.3928,
+    "draw": 0.2178,
+    "away": 0.3893,
+    "xg_home": 1.89,
+    "xg_away": 1.88
    }
   },
   {
@@ -3126,11 +3035,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6812,
-    "draw": 0.1886,
-    "away": 0.1302,
-    "xg_home": 2.33,
-    "xg_away": 0.91
+    "home": 0.6988,
+    "draw": 0.18,
+    "away": 0.1213,
+    "xg_home": 2.39,
+    "xg_away": 0.89
    }
   },
   {
@@ -3143,11 +3052,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5267,
-    "draw": 0.1962,
-    "away": 0.2771,
-    "xg_home": 2.43,
-    "xg_away": 1.72
+    "home": 0.5408,
+    "draw": 0.1929,
+    "away": 0.2664,
+    "xg_home": 2.46,
+    "xg_away": 1.68
    }
   },
   {
@@ -3160,11 +3069,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3189,
-    "draw": 0.2377,
-    "away": 0.4434,
-    "xg_home": 1.5,
-    "xg_away": 1.8
+    "home": 0.3129,
+    "draw": 0.2335,
+    "away": 0.4536,
+    "xg_home": 1.49,
+    "xg_away": 1.82
    }
   },
   {
@@ -3177,11 +3086,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2507,
-    "draw": 0.2126,
-    "away": 0.5367,
-    "xg_home": 1.45,
-    "xg_away": 2.19
+    "home": 0.2615,
+    "draw": 0.2121,
+    "away": 0.5264,
+    "xg_home": 1.49,
+    "xg_away": 2.18
    }
   },
   {
@@ -3194,11 +3103,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1423,
-    "draw": 0.1574,
-    "away": 0.7003,
-    "xg_home": 1.29,
-    "xg_away": 2.94
+    "home": 0.1542,
+    "draw": 0.1661,
+    "away": 0.6798,
+    "xg_home": 1.28,
+    "xg_away": 2.79
    }
   },
   {
@@ -3211,11 +3120,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6088,
-    "draw": 0.2097,
-    "away": 0.1815,
-    "xg_home": 2.16,
-    "xg_away": 1.09
+    "home": 0.6103,
+    "draw": 0.2101,
+    "away": 0.1796,
+    "xg_home": 2.14,
+    "xg_away": 1.07
    }
   },
   {
@@ -3228,11 +3137,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1102,
-    "draw": 0.1688,
-    "away": 0.721,
-    "xg_home": 0.88,
-    "xg_away": 2.54
+    "home": 0.1175,
+    "draw": 0.1738,
+    "away": 0.7087,
+    "xg_home": 0.91,
+    "xg_away": 2.48
    }
   },
   {
@@ -3245,11 +3154,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4392,
-    "draw": 0.2304,
-    "away": 0.3304,
-    "xg_home": 1.88,
-    "xg_away": 1.61
+    "home": 0.4393,
+    "draw": 0.2262,
+    "away": 0.3345,
+    "xg_home": 1.9,
+    "xg_away": 1.64
    }
   },
   {
@@ -3262,11 +3171,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5085,
-    "draw": 0.2405,
-    "away": 0.251,
-    "xg_home": 1.82,
-    "xg_away": 1.22
+    "home": 0.5101,
+    "draw": 0.2424,
+    "away": 0.2475,
+    "xg_home": 1.78,
+    "xg_away": 1.17
    }
   },
   {
@@ -3279,11 +3188,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5401,
-    "draw": 0.218,
-    "away": 0.2419,
-    "xg_home": 2.1,
-    "xg_away": 1.35
+    "home": 0.5386,
+    "draw": 0.2159,
+    "away": 0.2455,
+    "xg_home": 2.12,
+    "xg_away": 1.38
    }
   },
   {
@@ -3296,11 +3205,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.7046,
-    "draw": 0.148,
-    "away": 0.1474,
-    "xg_home": 3.17,
-    "xg_away": 1.43
+    "home": 0.6885,
+    "draw": 0.1562,
+    "away": 0.1554,
+    "xg_home": 3.02,
+    "xg_away": 1.4
    }
   },
   {
@@ -3313,11 +3222,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5731,
-    "draw": 0.2206,
-    "away": 0.2062,
+    "home": 0.5794,
+    "draw": 0.2183,
+    "away": 0.2023,
     "xg_home": 2.06,
-    "xg_away": 1.16
+    "xg_away": 1.14
    }
   },
   {
@@ -3330,11 +3239,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2915,
-    "draw": 0.2475,
-    "away": 0.4609,
-    "xg_home": 1.31,
-    "xg_away": 1.71
+    "home": 0.2839,
+    "draw": 0.2448,
+    "away": 0.4713,
+    "xg_home": 1.3,
+    "xg_away": 1.73
    }
   },
   {
@@ -3347,11 +3256,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4106,
-    "draw": 0.2517,
-    "away": 0.3377,
-    "xg_home": 1.59,
-    "xg_away": 1.42
+    "home": 0.4074,
+    "draw": 0.2583,
+    "away": 0.3343,
+    "xg_home": 1.51,
+    "xg_away": 1.34
    }
   },
   {
@@ -3364,11 +3273,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2927,
-    "draw": 0.2374,
-    "away": 0.4698,
-    "xg_home": 1.39,
-    "xg_away": 1.82
+    "home": 0.2907,
+    "draw": 0.2367,
+    "away": 0.4726,
+    "xg_home": 1.38,
+    "xg_away": 1.81
    }
   },
   {
@@ -3381,11 +3290,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1801,
-    "draw": 0.1718,
-    "away": 0.6481,
+    "home": 0.1864,
+    "draw": 0.1744,
+    "away": 0.6392,
     "xg_home": 1.45,
-    "xg_away": 2.79
+    "xg_away": 2.73
    }
   },
   {
@@ -3398,11 +3307,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.551,
-    "draw": 0.2187,
-    "away": 0.2303,
+    "home": 0.5413,
+    "draw": 0.2179,
+    "away": 0.2408,
     "xg_home": 2.08,
-    "xg_away": 1.27
+    "xg_away": 1.31
    }
   },
   {
@@ -3415,11 +3324,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5978,
-    "draw": 0.211,
-    "away": 0.1912,
-    "xg_home": 2.17,
-    "xg_away": 1.14
+    "home": 0.5992,
+    "draw": 0.2059,
+    "away": 0.1948,
+    "xg_home": 2.22,
+    "xg_away": 1.19
    }
   },
   {
@@ -3432,11 +3341,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6447,
-    "draw": 0.1759,
-    "away": 0.1794,
-    "xg_home": 2.71,
-    "xg_away": 1.39
+    "home": 0.6335,
+    "draw": 0.1818,
+    "away": 0.1847,
+    "xg_home": 2.6,
+    "xg_away": 1.36
    }
   },
   {
@@ -3449,11 +3358,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2264,
-    "draw": 0.2164,
-    "away": 0.5572,
-    "xg_home": 1.29,
-    "xg_away": 2.12
+    "home": 0.2389,
+    "draw": 0.226,
+    "away": 0.5351,
+    "xg_home": 1.26,
+    "xg_away": 1.98
    }
   },
   {
@@ -3466,11 +3375,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4684,
-    "draw": 0.2383,
-    "away": 0.2933,
-    "xg_home": 1.81,
-    "xg_away": 1.39
+    "home": 0.4846,
+    "draw": 0.2341,
+    "away": 0.2814,
+    "xg_home": 1.86,
+    "xg_away": 1.37
    }
   },
   {
@@ -3483,11 +3392,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4433,
-    "draw": 0.254,
-    "away": 0.3027,
-    "xg_home": 1.63,
-    "xg_away": 1.3
+    "home": 0.4641,
+    "draw": 0.2474,
+    "away": 0.2884,
+    "xg_home": 1.69,
+    "xg_away": 1.28
    }
   },
   {
@@ -3500,11 +3409,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4394,
-    "draw": 0.212,
-    "away": 0.3486,
-    "xg_home": 2.07,
-    "xg_away": 1.82
+    "home": 0.4382,
+    "draw": 0.2167,
+    "away": 0.3451,
+    "xg_home": 1.98,
+    "xg_away": 1.73
    }
   },
   {
@@ -3517,10 +3426,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4453,
-    "draw": 0.2483,
-    "away": 0.3064,
-    "xg_home": 1.68,
+    "home": 0.4513,
+    "draw": 0.2437,
+    "away": 0.3049,
+    "xg_home": 1.71,
     "xg_away": 1.36
    }
   },
@@ -3534,11 +3443,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4578,
-    "draw": 0.2338,
-    "away": 0.3084,
-    "xg_home": 1.83,
-    "xg_away": 1.46
+    "home": 0.468,
+    "draw": 0.2282,
+    "away": 0.3038,
+    "xg_home": 1.9,
+    "xg_away": 1.48
    }
   },
   {
@@ -3551,11 +3460,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3642,
-    "draw": 0.2336,
-    "away": 0.4022,
-    "xg_home": 1.67,
-    "xg_away": 1.76
+    "home": 0.3637,
+    "draw": 0.2294,
+    "away": 0.4069,
+    "xg_home": 1.69,
+    "xg_away": 1.8
    }
   },
   {
@@ -3568,11 +3477,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1923,
-    "draw": 0.2032,
-    "away": 0.6045,
-    "xg_home": 1.22,
-    "xg_away": 2.29
+    "home": 0.2074,
+    "draw": 0.2055,
+    "away": 0.5871,
+    "xg_home": 1.27,
+    "xg_away": 2.25
    }
   },
   {
@@ -3585,11 +3494,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1665,
-    "draw": 0.1786,
-    "away": 0.6549,
-    "xg_home": 1.25,
-    "xg_away": 2.6
+    "home": 0.1707,
+    "draw": 0.1779,
+    "away": 0.6514,
+    "xg_home": 1.27,
+    "xg_away": 2.61
    }
   },
   {
@@ -3602,11 +3511,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4286,
-    "draw": 0.2194,
-    "away": 0.352,
-    "xg_home": 1.98,
-    "xg_away": 1.77
+    "home": 0.4247,
+    "draw": 0.2257,
+    "away": 0.3496,
+    "xg_home": 1.85,
+    "xg_away": 1.67
    }
   },
   {
@@ -3619,11 +3528,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4266,
-    "draw": 0.239,
-    "away": 0.3344,
+    "home": 0.4294,
+    "draw": 0.2387,
+    "away": 0.3319,
     "xg_home": 1.74,
-    "xg_away": 1.52
+    "xg_away": 1.51
    }
   },
   {
@@ -3636,11 +3545,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4887,
-    "draw": 0.2349,
-    "away": 0.2764,
-    "xg_home": 1.88,
-    "xg_away": 1.36
+    "home": 0.4937,
+    "draw": 0.2302,
+    "away": 0.276,
+    "xg_home": 1.91,
+    "xg_away": 1.37
    }
   },
   {
@@ -3653,11 +3562,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1441,
-    "draw": 0.1892,
-    "away": 0.6667,
-    "xg_home": 1.0,
-    "xg_away": 2.36
+    "home": 0.1507,
+    "draw": 0.1966,
+    "away": 0.6527,
+    "xg_home": 0.99,
+    "xg_away": 2.27
    }
   },
   {
@@ -3670,11 +3579,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2583,
-    "draw": 0.2292,
-    "away": 0.5124,
-    "xg_home": 1.35,
-    "xg_away": 1.97
+    "home": 0.2447,
+    "draw": 0.2193,
+    "away": 0.536,
+    "xg_home": 1.34,
+    "xg_away": 2.06
    }
   },
   {
@@ -3687,11 +3596,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2326,
-    "draw": 0.2318,
-    "away": 0.5356,
-    "xg_home": 1.18,
-    "xg_away": 1.91
+    "home": 0.2424,
+    "draw": 0.236,
+    "away": 0.5216,
+    "xg_home": 1.19,
+    "xg_away": 1.85
    }
   },
   {
@@ -3704,11 +3613,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1214,
-    "draw": 0.1485,
-    "away": 0.7301,
+    "home": 0.1269,
+    "draw": 0.1513,
+    "away": 0.7218,
     "xg_home": 1.19,
-    "xg_away": 3.01
+    "xg_away": 2.94
    }
   },
   {
@@ -3721,11 +3630,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3459,
-    "draw": 0.2401,
-    "away": 0.414,
-    "xg_home": 1.54,
-    "xg_away": 1.7
+    "home": 0.3481,
+    "draw": 0.2353,
+    "away": 0.4166,
+    "xg_home": 1.58,
+    "xg_away": 1.74
    }
   },
   {
@@ -3738,11 +3647,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5339,
-    "draw": 0.2257,
-    "away": 0.2405,
-    "xg_home": 2.0,
-    "xg_away": 1.27
+    "home": 0.5246,
+    "draw": 0.2274,
+    "away": 0.248,
+    "xg_home": 1.97,
+    "xg_away": 1.29
    }
   },
   {
@@ -3755,10 +3664,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6027,
-    "draw": 0.2035,
-    "away": 0.1937,
-    "xg_home": 2.24,
+    "home": 0.624,
+    "draw": 0.1947,
+    "away": 0.1814,
+    "xg_home": 2.35,
     "xg_away": 1.18
    }
   },
@@ -3772,11 +3681,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6097,
+    "home": 0.6014,
     "draw": 0.2099,
-    "away": 0.1804,
-    "xg_home": 2.17,
-    "xg_away": 1.08
+    "away": 0.1887,
+    "xg_home": 2.16,
+    "xg_away": 1.12
    }
   },
   {
@@ -3789,11 +3698,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4059,
-    "draw": 0.2312,
-    "away": 0.363,
-    "xg_home": 1.81,
-    "xg_away": 1.7
+    "home": 0.4234,
+    "draw": 0.2223,
+    "away": 0.3542,
+    "xg_home": 1.92,
+    "xg_away": 1.75
    }
   },
   {
@@ -3806,11 +3715,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6034,
-    "draw": 0.1873,
-    "away": 0.2093,
-    "xg_home": 2.56,
-    "xg_away": 1.46
+    "home": 0.5945,
+    "draw": 0.194,
+    "away": 0.2115,
+    "xg_home": 2.43,
+    "xg_away": 1.39
    }
   },
   {
@@ -3823,11 +3732,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3842,
-    "draw": 0.2507,
-    "away": 0.365,
-    "xg_home": 1.54,
-    "xg_away": 1.49
+    "home": 0.377,
+    "draw": 0.2535,
+    "away": 0.3695,
+    "xg_home": 1.49,
+    "xg_away": 1.47
    }
   },
   {
@@ -3840,11 +3749,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3723,
-    "draw": 0.249,
-    "away": 0.3787,
-    "xg_home": 1.54,
-    "xg_away": 1.56
+    "home": 0.3815,
+    "draw": 0.2522,
+    "away": 0.3662,
+    "xg_home": 1.51,
+    "xg_away": 1.47
    }
   },
   {
@@ -3857,10 +3766,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.704,
-    "draw": 0.1662,
-    "away": 0.1298,
-    "xg_home": 2.69,
+    "home": 0.7007,
+    "draw": 0.1676,
+    "away": 0.1317,
+    "xg_home": 2.65,
     "xg_away": 1.08
    }
   },
@@ -3874,11 +3783,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5373,
-    "draw": 0.2061,
-    "away": 0.2567,
-    "xg_home": 2.29,
-    "xg_away": 1.54
+    "home": 0.5152,
+    "draw": 0.2099,
+    "away": 0.2748,
+    "xg_home": 2.21,
+    "xg_away": 1.58
    }
   },
   {
@@ -3891,11 +3800,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1656,
-    "draw": 0.164,
-    "away": 0.6704,
-    "xg_home": 1.43,
-    "xg_away": 2.9
+    "home": 0.1764,
+    "draw": 0.1651,
+    "away": 0.6585,
+    "xg_home": 1.47,
+    "xg_away": 2.89
    }
   },
   {
@@ -3908,11 +3817,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4657,
-    "draw": 0.2329,
-    "away": 0.3014,
-    "xg_home": 1.88,
-    "xg_away": 1.48
+    "home": 0.49,
+    "draw": 0.2257,
+    "away": 0.2843,
+    "xg_home": 1.98,
+    "xg_away": 1.47
    }
   },
   {
@@ -3925,10 +3834,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2003,
-    "draw": 0.2213,
-    "away": 0.5784,
-    "xg_home": 1.11,
+    "home": 0.2041,
+    "draw": 0.2209,
+    "away": 0.575,
+    "xg_home": 1.13,
     "xg_away": 2.04
    }
   },
@@ -3942,11 +3851,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5649,
-    "draw": 0.2114,
-    "away": 0.2238,
-    "xg_home": 2.19,
-    "xg_away": 1.3
+    "home": 0.572,
+    "draw": 0.2056,
+    "away": 0.2224,
+    "xg_home": 2.24,
+    "xg_away": 1.33
    }
   },
   {
@@ -3959,11 +3868,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5646,
-    "draw": 0.2182,
-    "away": 0.2172,
-    "xg_home": 2.09,
-    "xg_away": 1.22
+    "home": 0.5777,
+    "draw": 0.2152,
+    "away": 0.2071,
+    "xg_home": 2.1,
+    "xg_away": 1.18
    }
   },
   {
@@ -3976,11 +3885,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.641,
-    "draw": 0.2049,
-    "away": 0.1541,
-    "xg_home": 2.18,
-    "xg_away": 0.97
+    "home": 0.6432,
+    "draw": 0.2062,
+    "away": 0.1506,
+    "xg_home": 2.14,
+    "xg_away": 0.92
    }
   },
   {
@@ -3993,11 +3902,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4358,
-    "draw": 0.2156,
-    "away": 0.3486,
-    "xg_home": 2.05,
-    "xg_away": 1.82
+    "home": 0.4302,
+    "draw": 0.2154,
+    "away": 0.3543,
+    "xg_home": 2.01,
+    "xg_away": 1.81
    }
   },
   {
@@ -4010,11 +3919,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2853,
-    "draw": 0.2418,
-    "away": 0.4728,
-    "xg_home": 1.34,
-    "xg_away": 1.78
+    "home": 0.2906,
+    "draw": 0.2472,
+    "away": 0.4622,
+    "xg_home": 1.3,
+    "xg_away": 1.7
    }
   },
   {
@@ -4027,11 +3936,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.8293,
-    "draw": 0.1089,
-    "away": 0.0618,
-    "xg_home": 3.35,
-    "xg_away": 0.85
+    "home": 0.8194,
+    "draw": 0.1148,
+    "away": 0.0658,
+    "xg_home": 3.24,
+    "xg_away": 0.86
    }
   },
   {
@@ -4044,11 +3953,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.7926,
-    "draw": 0.1205,
-    "away": 0.0869,
-    "xg_home": 3.4,
-    "xg_away": 1.12
+    "home": 0.79,
+    "draw": 0.1204,
+    "away": 0.0896,
+    "xg_home": 3.38,
+    "xg_away": 1.13
    }
   },
   {
@@ -4061,11 +3970,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2744,
-    "draw": 0.2122,
-    "away": 0.5134,
-    "xg_home": 1.57,
-    "xg_away": 2.19
+    "home": 0.2756,
+    "draw": 0.2107,
+    "away": 0.5137,
+    "xg_home": 1.58,
+    "xg_away": 2.2
    }
   },
   {
@@ -4078,10 +3987,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.577,
-    "draw": 0.2186,
-    "away": 0.2044,
-    "xg_home": 2.08,
+    "home": 0.5804,
+    "draw": 0.2153,
+    "away": 0.2043,
+    "xg_home": 2.1,
     "xg_away": 1.16
    }
   },
@@ -4095,10 +4004,10 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4247,
-    "draw": 0.2506,
-    "away": 0.3247,
-    "xg_home": 1.63,
+    "home": 0.4246,
+    "draw": 0.2495,
+    "away": 0.3259,
+    "xg_home": 1.62,
     "xg_away": 1.39
    }
   },
@@ -4112,11 +4021,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3914,
-    "draw": 0.2468,
-    "away": 0.3618,
+    "home": 0.3974,
+    "draw": 0.2467,
+    "away": 0.3559,
     "xg_home": 1.6,
-    "xg_away": 1.53
+    "xg_away": 1.5
    }
   },
   {
@@ -4129,11 +4038,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3316,
-    "draw": 0.2143,
-    "away": 0.4541,
-    "xg_home": 1.77,
-    "xg_away": 2.09
+    "home": 0.3313,
+    "draw": 0.2149,
+    "away": 0.4538,
+    "xg_home": 1.72,
+    "xg_away": 2.05
    }
   },
   {
@@ -4146,11 +4055,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3264,
-    "draw": 0.253,
-    "away": 0.4206,
-    "xg_home": 1.39,
-    "xg_away": 1.61
+    "home": 0.3192,
+    "draw": 0.2532,
+    "away": 0.4276,
+    "xg_home": 1.35,
+    "xg_away": 1.6
    }
   },
   {
@@ -4163,11 +4072,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2619,
-    "draw": 0.2179,
-    "away": 0.5202,
-    "xg_home": 1.43,
-    "xg_away": 2.09
+    "home": 0.2553,
+    "draw": 0.2121,
+    "away": 0.5326,
+    "xg_home": 1.44,
+    "xg_away": 2.16
    }
   },
   {
@@ -4180,11 +4089,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.244,
-    "draw": 0.2301,
-    "away": 0.5259,
-    "xg_home": 1.23,
-    "xg_away": 1.92
+    "home": 0.2487,
+    "draw": 0.2351,
+    "away": 0.5162,
+    "xg_home": 1.22,
+    "xg_away": 1.86
    }
   },
   {
@@ -4197,11 +4106,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5954,
-    "draw": 0.2165,
-    "away": 0.1881,
-    "xg_home": 2.09,
-    "xg_away": 1.09
+    "home": 0.6001,
+    "draw": 0.2159,
+    "away": 0.184,
+    "xg_home": 2.06,
+    "xg_away": 1.05
    }
   },
   {
@@ -4214,11 +4123,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3618,
-    "draw": 0.2429,
-    "away": 0.3953,
-    "xg_home": 1.57,
-    "xg_away": 1.65
+    "home": 0.3621,
+    "draw": 0.2365,
+    "away": 0.4014,
+    "xg_home": 1.61,
+    "xg_away": 1.7
    }
   },
   {
@@ -4231,11 +4140,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.413,
-    "draw": 0.2375,
-    "away": 0.3495,
-    "xg_home": 1.74,
-    "xg_away": 1.58
+    "home": 0.4183,
+    "draw": 0.2364,
+    "away": 0.3452,
+    "xg_home": 1.75,
+    "xg_away": 1.57
    }
   },
   {
@@ -4248,11 +4157,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6932,
-    "draw": 0.1813,
-    "away": 0.1255,
-    "xg_home": 2.42,
-    "xg_away": 0.93
+    "home": 0.7087,
+    "draw": 0.1731,
+    "away": 0.1182,
+    "xg_home": 2.49,
+    "xg_away": 0.91
    }
   },
   {
@@ -4265,11 +4174,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4946,
-    "draw": 0.2289,
-    "away": 0.2765,
-    "xg_home": 1.94,
-    "xg_away": 1.39
+    "home": 0.5032,
+    "draw": 0.2214,
+    "away": 0.2754,
+    "xg_home": 2.01,
+    "xg_away": 1.42
    }
   },
   {
@@ -4282,11 +4191,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.7012,
-    "draw": 0.1526,
-    "away": 0.1462,
-    "xg_home": 3.06,
-    "xg_away": 1.38
+    "home": 0.6845,
+    "draw": 0.1594,
+    "away": 0.1562,
+    "xg_home": 2.95,
+    "xg_away": 1.39
    }
   },
   {
@@ -4299,11 +4208,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6186,
-    "draw": 0.2102,
-    "away": 0.1712,
-    "xg_home": 2.15,
-    "xg_away": 1.03
+    "home": 0.6094,
+    "draw": 0.2148,
+    "away": 0.1757,
+    "xg_home": 2.06,
+    "xg_away": 1.0
    }
   },
   {
@@ -4316,11 +4225,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4948,
-    "draw": 0.226,
-    "away": 0.2792,
-    "xg_home": 1.97,
-    "xg_away": 1.44
+    "home": 0.4847,
+    "draw": 0.2272,
+    "away": 0.2881,
+    "xg_home": 1.95,
+    "xg_away": 1.46
    }
   },
   {
@@ -4333,11 +4242,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5106,
-    "draw": 0.2022,
-    "away": 0.2873,
-    "xg_home": 2.33,
-    "xg_away": 1.72
+    "home": 0.502,
+    "draw": 0.206,
+    "away": 0.292,
+    "xg_home": 2.25,
+    "xg_away": 1.68
    }
   },
   {
@@ -4350,11 +4259,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4747,
-    "draw": 0.2241,
-    "away": 0.3011,
-    "xg_home": 2.01,
-    "xg_away": 1.57
+    "home": 0.4971,
+    "draw": 0.2178,
+    "away": 0.2851,
+    "xg_home": 2.09,
+    "xg_away": 1.55
    }
   },
   {
@@ -4367,11 +4276,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2173,
-    "draw": 0.1907,
-    "away": 0.592,
-    "xg_home": 1.49,
-    "xg_away": 2.51
+    "home": 0.2336,
+    "draw": 0.1947,
+    "away": 0.5717,
+    "xg_home": 1.52,
+    "xg_away": 2.43
    }
   },
   {
@@ -4384,11 +4293,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3693,
-    "draw": 0.2526,
-    "away": 0.3781,
-    "xg_home": 1.49,
-    "xg_away": 1.51
+    "home": 0.3633,
+    "draw": 0.2569,
+    "away": 0.3798,
+    "xg_home": 1.43,
+    "xg_away": 1.47
    }
   },
   {
@@ -4401,11 +4310,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2064,
-    "draw": 0.1905,
-    "away": 0.6031,
-    "xg_home": 1.41,
-    "xg_away": 2.49
+    "home": 0.2041,
+    "draw": 0.1915,
+    "away": 0.6043,
+    "xg_home": 1.36,
+    "xg_away": 2.45
    }
   },
   {
@@ -4418,11 +4327,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2051,
-    "draw": 0.228,
-    "away": 0.5669,
-    "xg_home": 1.1,
-    "xg_away": 1.97
+    "home": 0.2095,
+    "draw": 0.226,
+    "away": 0.5645,
+    "xg_home": 1.11,
+    "xg_away": 1.96
    }
   },
   {
@@ -4435,11 +4344,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.6123,
-    "draw": 0.1948,
-    "away": 0.1929,
-    "xg_home": 2.4,
-    "xg_away": 1.29
+    "home": 0.6103,
+    "draw": 0.1956,
+    "away": 0.1941,
+    "xg_home": 2.38,
+    "xg_away": 1.28
    }
   },
   {
@@ -4452,11 +4361,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2287,
-    "draw": 0.2162,
-    "away": 0.5551,
-    "xg_home": 1.28,
-    "xg_away": 2.1
+    "home": 0.2256,
+    "draw": 0.2147,
+    "away": 0.5597,
+    "xg_home": 1.26,
+    "xg_away": 2.11
    }
   },
   {
@@ -4469,11 +4378,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.4281,
-    "draw": 0.2466,
-    "away": 0.3253,
-    "xg_home": 1.68,
-    "xg_away": 1.43
+    "home": 0.4393,
+    "draw": 0.2432,
+    "away": 0.3175,
+    "xg_home": 1.7,
+    "xg_away": 1.41
    }
   },
   {
@@ -4486,11 +4395,11 @@
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2133,
-    "draw": 0.2155,
-    "away": 0.5712,
-    "xg_home": 1.22,
-    "xg_away": 2.12
+    "home": 0.2225,
+    "draw": 0.2129,
+    "away": 0.5646,
+    "xg_home": 1.26,
+    "xg_away": 2.14
    }
   }
  ]
