@@ -70,7 +70,7 @@
   "tied_title_playoff": false,
   "tied_relegation_playoff": false
  },
- "updated_at": "2026-12-09T02:16:42Z",
+ "updated_at": "2026-12-09T16:18:25Z",
  "source": "football-data.org",
  "matchday": {
   "current": 8,
@@ -129,15 +129,24 @@
   "relegation_playoff_survival": null
  },
  "next_round": {
-  "matchday": 8,
-  "label": "in midweek",
+  "matchday": 16,
+  "label": "this weekend",
   "fixtures": [
-   564698
+   564783,
+   564782,
+   564784,
+   564779,
+   564785,
+   564787,
+   564781,
+   564786,
+   564780,
+   564778
   ]
  },
  "history": {
   "snapshots": 17,
-  "updated_at": "2026-12-09T02:16:42Z"
+  "updated_at": "2026-12-09T16:18:25Z"
  },
  "teams": [
   {
@@ -237,7 +246,7 @@
    "magic": {
     "title": 59,
     "ucl": 50,
-    "europe": 46,
+    "europe": 45,
     "safety": 37
    },
    "remaining": 22,
@@ -340,7 +349,7 @@
    "magic": {
     "title": null,
     "ucl": 58,
-    "europe": 54,
+    "europe": 53,
     "safety": 45
    },
    "remaining": 22,
@@ -443,7 +452,7 @@
    "magic": {
     "title": null,
     "ucl": 61,
-    "europe": 57,
+    "europe": 56,
     "safety": 48
    },
    "remaining": 22,
@@ -546,7 +555,7 @@
    "magic": {
     "title": null,
     "ucl": 65,
-    "europe": 61,
+    "europe": 60,
     "safety": 52
    },
    "remaining": 23,
@@ -649,7 +658,7 @@
    "magic": {
     "title": null,
     "ucl": null,
-    "europe": 66,
+    "europe": 65,
     "safety": 57
    },
    "remaining": 23,
@@ -855,7 +864,7 @@
    "magic": {
     "title": null,
     "ucl": null,
-    "europe": null,
+    "europe": 69,
     "safety": 61
    },
    "remaining": 23,
@@ -958,10 +967,10 @@
    "magic": {
     "title": null,
     "ucl": null,
-    "europe": 71,
+    "europe": null,
     "safety": 62
    },
-   "remaining": 24,
+   "remaining": 23,
    "scenarios": []
   },
   {
@@ -1476,7 +1485,7 @@
     "europe": null,
     "safety": 64
    },
-   "remaining": 24,
+   "remaining": 23,
    "scenarios": []
   },
   {
