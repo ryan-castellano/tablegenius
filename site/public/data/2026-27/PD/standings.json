@@ -70,7 +70,7 @@
   "tied_title_playoff": false,
   "tied_relegation_playoff": false
  },
- "updated_at": "2026-12-11T19:15:45Z",
+ "updated_at": "2026-12-12T08:34:32Z",
  "source": "football-data.org",
  "matchday": {
   "current": 16,
@@ -146,7 +146,7 @@
  },
  "history": {
   "snapshots": 17,
-  "updated_at": "2026-12-11T19:15:45Z"
+  "updated_at": "2026-12-12T08:34:32Z"
  },
  "teams": [
   {
@@ -2212,7 +2212,36 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
-  "diffs": []
+  "totals_match": false,
+  "diffs": [
+   {
+    "team": "Sevilla FC",
+    "issue": "totals differ",
+    "ours": [
+     15,
+     25,
+     5
+    ],
+    "api": [
+     16,
+     26,
+     5
+    ]
+   },
+   {
+    "team": "Elche CF",
+    "issue": "totals differ",
+    "ours": [
+     15,
+     11,
+     -9
+    ],
+    "api": [
+     16,
+     12,
+     -9
+    ]
+   }
+  ]
  }
 }

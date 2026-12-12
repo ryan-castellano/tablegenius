@@ -72,7 +72,7 @@
   "tied_title_playoff": false,
   "tied_relegation_playoff": false
  },
- "updated_at": "2026-12-11T19:16:11Z",
+ "updated_at": "2026-12-12T08:34:57Z",
  "source": "football-data.org",
  "matchday": {
   "current": 13,
@@ -147,7 +147,7 @@
  },
  "history": {
   "snapshots": 13,
-  "updated_at": "2026-12-11T19:16:11Z"
+  "updated_at": "2026-12-12T08:34:57Z"
  },
  "teams": [
   {
@@ -1989,8 +1989,22 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
+  "totals_match": false,
   "diffs": [
+   {
+    "team": "Hamburger SV",
+    "issue": "totals differ",
+    "ours": [
+     12,
+     16,
+     -13
+    ],
+    "api": [
+     13,
+     16,
+     -15
+    ]
+   },
    {
     "team": "SC Paderborn 07",
     "issue": "position differs (tiebreak)",
@@ -2002,6 +2016,20 @@
     "issue": "position differs (tiebreak)",
     "ours": 13,
     "api": 14
+   },
+   {
+    "team": "FC Schalke 04",
+    "issue": "totals differ",
+    "ours": [
+     12,
+     7,
+     -14
+    ],
+    "api": [
+     13,
+     10,
+     -12
+    ]
    }
   ]
  }

@@ -79,7 +79,7 @@
   "tied_title_playoff": false,
   "tied_relegation_playoff": false
  },
- "updated_at": "2026-12-11T19:16:49Z",
+ "updated_at": "2026-12-12T08:35:36Z",
  "source": "football-data.org",
  "matchday": {
   "current": 11,
@@ -145,7 +145,7 @@
  },
  "history": {
   "snapshots": 14,
-  "updated_at": "2026-12-11T19:16:49Z"
+  "updated_at": "2026-12-12T08:35:36Z"
  },
  "teams": [
   {
@@ -1987,7 +1987,36 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
-  "diffs": []
+  "totals_match": false,
+  "diffs": [
+   {
+    "team": "FC Arouca",
+    "issue": "totals differ",
+    "ours": [
+     13,
+     21,
+     4
+    ],
+    "api": [
+     14,
+     22,
+     4
+    ]
+   },
+   {
+    "team": "Académico de Viseu FC",
+    "issue": "totals differ",
+    "ours": [
+     13,
+     20,
+     -1
+    ],
+    "api": [
+     14,
+     21,
+     -1
+    ]
+   }
+  ]
  }
 }
