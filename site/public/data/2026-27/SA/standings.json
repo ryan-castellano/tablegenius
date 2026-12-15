@@ -68,7 +68,7 @@
   "tied_title_playoff": true,
   "tied_relegation_playoff": true
  },
- "updated_at": "2026-12-14T18:55:19Z",
+ "updated_at": "2026-12-15T13:09:18Z",
  "source": "football-data.org",
  "matchday": {
   "current": 15,
@@ -136,7 +136,7 @@
  },
  "history": {
   "snapshots": 16,
-  "updated_at": "2026-12-14T18:55:19Z"
+  "updated_at": "2026-12-15T13:09:18Z"
  },
  "teams": [
   {
@@ -2202,7 +2202,70 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
-  "diffs": []
+  "totals_match": false,
+  "diffs": [
+   {
+    "team": "Juventus FC",
+    "issue": "totals differ",
+    "ours": [
+     14,
+     24,
+     8
+    ],
+    "api": [
+     15,
+     24,
+     7
+    ]
+   },
+   {
+    "team": "Atalanta BC",
+    "issue": "totals differ",
+    "ours": [
+     14,
+     19,
+     -2
+    ],
+    "api": [
+     15,
+     22,
+     1
+    ]
+   },
+   {
+    "team": "SSC Napoli",
+    "issue": "position differs (tiebreak)",
+    "ours": 9,
+    "api": 10
+   },
+   {
+    "team": "Genoa CFC",
+    "issue": "totals differ",
+    "ours": [
+     14,
+     17,
+     -7
+    ],
+    "api": [
+     15,
+     17,
+     -10
+    ]
+   },
+   {
+    "team": "AC Monza",
+    "issue": "totals differ",
+    "ours": [
+     14,
+     13,
+     -7
+    ],
+    "api": [
+     15,
+     16,
+     -6
+    ]
+   }
+  ]
  }
 }

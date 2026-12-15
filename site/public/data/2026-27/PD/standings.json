@@ -70,7 +70,7 @@
   "tied_title_playoff": false,
   "tied_relegation_playoff": false
  },
- "updated_at": "2026-12-14T18:55:06Z",
+ "updated_at": "2026-12-15T13:09:05Z",
  "source": "football-data.org",
  "matchday": {
   "current": 16,
@@ -137,7 +137,7 @@
  },
  "history": {
   "snapshots": 17,
-  "updated_at": "2026-12-14T18:55:06Z"
+  "updated_at": "2026-12-15T13:09:05Z"
  },
  "teams": [
   {
@@ -2203,7 +2203,42 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
-  "diffs": []
+  "totals_match": false,
+  "diffs": [
+   {
+    "team": "RCD Espanyol de Barcelona",
+    "issue": "totals differ",
+    "ours": [
+     15,
+     17,
+     0
+    ],
+    "api": [
+     16,
+     18,
+     0
+    ]
+   },
+   {
+    "team": "Rayo Vallecano de Madrid",
+    "issue": "position differs (tiebreak)",
+    "ours": 13,
+    "api": 14
+   },
+   {
+    "team": "RC Celta de Vigo",
+    "issue": "totals differ",
+    "ours": [
+     15,
+     13,
+     -5
+    ],
+    "api": [
+     16,
+     14,
+     -5
+    ]
+   }
+  ]
  }
 }

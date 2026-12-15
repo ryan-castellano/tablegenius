@@ -1,7 +1,7 @@
 {
  "league": "SA",
  "season": "2026-27",
- "updated_at": "2026-12-14T18:55:19Z",
+ "updated_at": "2026-12-15T13:09:18Z",
  "results_hash": "43cf4f1399944fefd5665859a6e2cef8ee156f9e",
  "teams": [
   {
@@ -1630,23 +1630,17 @@
    "id": 558497,
    "utc_date": "2026-12-14T17:30:00Z",
    "matchday": 15,
-   "status": "IN_PLAY",
+   "status": "TIMED",
    "home_id": 102,
    "away_id": 107,
-   "home_goals": 2,
-   "away_goals": 0,
+   "home_goals": null,
+   "away_goals": null,
    "forecast": {
     "home": 0.5501,
     "draw": 0.2297,
     "away": 0.2202,
     "xg_home": 1.76,
     "xg_away": 1.01
-   },
-   "market": {
-    "home": 0.5243,
-    "draw": 0.2463,
-    "away": 0.2294,
-    "source": "average of bookmakers"
    }
   },
   {
@@ -1664,12 +1658,6 @@
     "away": 0.1337,
     "xg_home": 2.37,
     "xg_away": 0.9
-   },
-   "market": {
-    "home": 0.668,
-    "draw": 0.1991,
-    "away": 0.1328,
-    "source": "average of bookmakers"
    }
   },
   {
