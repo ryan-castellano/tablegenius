@@ -81,7 +81,7 @@
   "tied_title_playoff": true,
   "tied_relegation_playoff": true
  },
- "updated_at": "2026-12-18T09:22:41Z",
+ "updated_at": "2026-12-18T20:56:29Z",
  "source": "football-data.org",
  "matchday": {
   "current": 15,
@@ -140,15 +140,15 @@
   "relegation_playoff_survival": 0.5
  },
  "next_round": {
-  "matchday": 16,
-  "label": "this weekend",
+  "matchday": 15,
+  "label": "in midweek",
   "fixtures": [
-   558808
+   558810
   ]
  },
  "history": {
   "snapshots": 17,
-  "updated_at": "2026-12-18T09:22:41Z"
+  "updated_at": "2026-12-18T20:56:29Z"
  },
  "teams": [
   {
@@ -1990,7 +1990,42 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
-  "diffs": []
+  "totals_match": false,
+  "diffs": [
+   {
+    "team": "Telstar 1963",
+    "issue": "totals differ",
+    "ours": [
+     16,
+     11,
+     -13
+    ],
+    "api": [
+     17,
+     14,
+     -11
+    ]
+   },
+   {
+    "team": "Sparta Rotterdam",
+    "issue": "position differs (tiebreak)",
+    "ours": 15,
+    "api": 16
+   },
+   {
+    "team": "Willem II Tilburg",
+    "issue": "totals differ",
+    "ours": [
+     16,
+     8,
+     -29
+    ],
+    "api": [
+     17,
+     8,
+     -31
+    ]
+   }
+  ]
  }
 }
