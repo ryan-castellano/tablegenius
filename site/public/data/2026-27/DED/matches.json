@@ -1,7 +1,7 @@
 {
  "league": "DED",
  "season": "2026-27",
- "updated_at": "2026-12-18T20:56:29Z",
+ "updated_at": "2026-12-19T00:06:08Z",
  "results_hash": "f23e5f4ecd1c288a7306ba502c28ea1238253012",
  "teams": [
   {
@@ -1443,6 +1443,23 @@
    "away_goals": 0
   },
   {
+   "id": 558810,
+   "utc_date": "2026-12-06T00:00:00Z",
+   "matchday": 15,
+   "status": "POSTPONED",
+   "home_id": 680,
+   "away_id": 670,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.3519,
+    "draw": 0.2395,
+    "away": 0.4086,
+    "xg_home": 1.52,
+    "xg_away": 1.66
+   }
+  },
+  {
    "id": 558815,
    "utc_date": "2026-12-06T11:15:00Z",
    "matchday": 15,
@@ -1556,11 +1573,11 @@
    "id": 558794,
    "utc_date": "2026-12-18T19:00:00Z",
    "matchday": 17,
-   "status": "IN_PLAY",
+   "status": "TIMED",
    "home_id": 1912,
    "away_id": 672,
-   "home_goals": 2,
-   "away_goals": 0,
+   "home_goals": null,
+   "away_goals": null,
    "forecast": {
     "home": 0.5962,
     "draw": 0.2158,
@@ -1913,6 +1930,23 @@
    }
   },
   {
+   "id": 558778,
+   "utc_date": "2027-01-15T19:00:00Z",
+   "matchday": 19,
+   "status": "TIMED",
+   "home_id": 673,
+   "away_id": 6806,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.5919,
+    "draw": 0.2091,
+    "away": 0.199,
+    "xg_home": 2.15,
+    "xg_away": 1.16
+   }
+  },
+  {
    "id": 558776,
    "utc_date": "2027-01-16T15:30:00Z",
    "matchday": 19,
@@ -1944,23 +1978,6 @@
     "away": 0.5574,
     "xg_home": 1.4,
     "xg_away": 2.23
-   }
-  },
-  {
-   "id": 558778,
-   "utc_date": "2027-01-16T19:00:00Z",
-   "matchday": 19,
-   "status": "TIMED",
-   "home_id": 673,
-   "away_id": 6806,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.5919,
-    "draw": 0.2091,
-    "away": 0.199,
-    "xg_home": 2.15,
-    "xg_away": 1.16
    }
   },
   {
@@ -2369,23 +2386,6 @@
     "away": 0.3856,
     "xg_home": 1.75,
     "xg_away": 1.75
-   }
-  },
-  {
-   "id": 558810,
-   "utc_date": "2027-02-05T20:00:00Z",
-   "matchday": 15,
-   "status": "TIMED",
-   "home_id": 680,
-   "away_id": 670,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.3519,
-    "draw": 0.2395,
-    "away": 0.4086,
-    "xg_home": 1.52,
-    "xg_away": 1.66
    }
   },
   {
