@@ -1,45 +1,45 @@
 {
  "season": "2026-27",
- "updated_at": "2026-12-21T10:21:18Z",
+ "updated_at": "2026-12-21T23:27:41Z",
  "has_backtest": true,
  "leagues": [
   {
    "code": "PL",
    "name": "Premier League",
    "country": "England",
-   "updated_at": "2026-12-21T10:20:02Z",
+   "updated_at": "2026-12-21T23:26:25Z",
    "matchday": {
-    "current": 16,
+    "current": 17,
     "total": 38,
-    "matches_played": 159,
+    "matches_played": 160,
     "matches_total": 380
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-12-20T20:28:28Z",
+   "model_as_of": "2026-12-21T23:26:22Z",
    "has_history": true
   },
   {
    "code": "PD",
    "name": "LaLiga",
    "country": "Spain",
-   "updated_at": "2026-12-21T10:20:13Z",
+   "updated_at": "2026-12-21T23:26:37Z",
    "matchday": {
-    "current": 17,
+    "current": 18,
     "total": 38,
-    "matches_played": 171,
+    "matches_played": 172,
     "matches_total": 380
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-12-21T00:13:43Z",
+   "model_as_of": "2026-12-21T23:26:35Z",
    "has_history": true
   },
   {
    "code": "SA",
    "name": "Serie A",
    "country": "Italy",
-   "updated_at": "2026-12-21T10:20:27Z",
+   "updated_at": "2026-12-21T23:26:49Z",
    "matchday": {
     "current": 17,
     "total": 38,
@@ -55,7 +55,7 @@
    "code": "BL1",
    "name": "Bundesliga",
    "country": "Germany",
-   "updated_at": "2026-12-21T10:20:39Z",
+   "updated_at": "2026-12-21T23:27:01Z",
    "matchday": {
     "current": 15,
     "total": 34,
@@ -71,7 +71,7 @@
    "code": "FL1",
    "name": "Ligue 1",
    "country": "France",
-   "updated_at": "2026-12-21T10:20:52Z",
+   "updated_at": "2026-12-21T23:27:14Z",
    "matchday": {
     "current": 15,
     "total": 34,
@@ -87,7 +87,7 @@
    "code": "DED",
    "name": "Eredivisie",
    "country": "Netherlands",
-   "updated_at": "2026-12-21T10:21:05Z",
+   "updated_at": "2026-12-21T23:27:27Z",
    "matchday": {
     "current": 15,
     "total": 34,
@@ -103,16 +103,16 @@
    "code": "PPL",
    "name": "Primeira Liga",
    "country": "Portugal",
-   "updated_at": "2026-12-21T10:21:18Z",
+   "updated_at": "2026-12-21T23:27:41Z",
    "matchday": {
     "current": 11,
     "total": 34,
-    "matches_played": 130,
+    "matches_played": 132,
     "matches_total": 306
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-12-21T00:14:48Z",
+   "model_as_of": "2026-12-21T23:27:40Z",
    "has_history": true
   }
  ]
