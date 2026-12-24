@@ -1,7 +1,7 @@
 {
  "league": "PL",
  "season": "2026-27",
- "updated_at": "2026-12-23T21:48:10Z",
+ "updated_at": "2026-12-24T02:12:38Z",
  "results_hash": "44d2f92803ac12821d84189bfba345e1496fb407",
  "teams": [
   {
@@ -2937,20 +2937,37 @@
    }
   },
   {
-   "id": 560772,
-   "utc_date": "2027-02-06T15:00:00Z",
+   "id": 560779,
+   "utc_date": "2027-02-05T20:00:00Z",
    "matchday": 24,
    "status": "TIMED",
-   "home_id": 57,
-   "away_id": 64,
+   "home_id": 341,
+   "away_id": 1044,
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5101,
-    "draw": 0.2653,
-    "away": 0.2246,
-    "xg_home": 1.66,
-    "xg_away": 1.02
+    "home": 0.4157,
+    "draw": 0.2867,
+    "away": 0.2975,
+    "xg_home": 1.4,
+    "xg_away": 1.14
+   }
+  },
+  {
+   "id": 560776,
+   "utc_date": "2027-02-06T12:30:00Z",
+   "matchday": 24,
+   "status": "TIMED",
+   "home_id": 349,
+   "away_id": 73,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.2475,
+    "draw": 0.252,
+    "away": 0.5005,
+    "xg_home": 1.19,
+    "xg_away": 1.78
    }
   },
   {
@@ -3005,91 +3022,6 @@
    }
   },
   {
-   "id": 560776,
-   "utc_date": "2027-02-06T15:00:00Z",
-   "matchday": 24,
-   "status": "TIMED",
-   "home_id": 349,
-   "away_id": 73,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.2475,
-    "draw": 0.252,
-    "away": 0.5005,
-    "xg_home": 1.19,
-    "xg_away": 1.78
-   }
-  },
-  {
-   "id": 560777,
-   "utc_date": "2027-02-06T15:00:00Z",
-   "matchday": 24,
-   "status": "TIMED",
-   "home_id": 62,
-   "away_id": 67,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.3553,
-    "draw": 0.2838,
-    "away": 0.3609,
-    "xg_home": 1.3,
-    "xg_away": 1.31
-   }
-  },
-  {
-   "id": 560778,
-   "utc_date": "2027-02-06T15:00:00Z",
-   "matchday": 24,
-   "status": "TIMED",
-   "home_id": 63,
-   "away_id": 65,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.2336,
-    "draw": 0.2598,
-    "away": 0.5066,
-    "xg_home": 1.08,
-    "xg_away": 1.7
-   }
-  },
-  {
-   "id": 560779,
-   "utc_date": "2027-02-06T15:00:00Z",
-   "matchday": 24,
-   "status": "TIMED",
-   "home_id": 341,
-   "away_id": 1044,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.4157,
-    "draw": 0.2867,
-    "away": 0.2975,
-    "xg_home": 1.4,
-    "xg_away": 1.14
-   }
-  },
-  {
-   "id": 560780,
-   "utc_date": "2027-02-06T15:00:00Z",
-   "matchday": 24,
-   "status": "TIMED",
-   "home_id": 66,
-   "away_id": 61,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.3987,
-    "draw": 0.2452,
-    "away": 0.3561,
-    "xg_home": 1.72,
-    "xg_away": 1.62
-   }
-  },
-  {
    "id": 560781,
    "utc_date": "2027-02-06T15:00:00Z",
    "matchday": 24,
@@ -3107,42 +3039,76 @@
    }
   },
   {
-   "id": 560782,
-   "utc_date": "2027-02-10T20:00:00Z",
-   "matchday": 25,
+   "id": 560780,
+   "utc_date": "2027-02-06T17:30:00Z",
+   "matchday": 24,
    "status": "TIMED",
-   "home_id": 62,
-   "away_id": 341,
+   "home_id": 66,
+   "away_id": 61,
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.3421,
-    "draw": 0.3035,
-    "away": 0.3544,
-    "xg_home": 1.15,
-    "xg_away": 1.17
+    "home": 0.3987,
+    "draw": 0.2452,
+    "away": 0.3561,
+    "xg_home": 1.72,
+    "xg_away": 1.62
    }
   },
   {
-   "id": 560783,
-   "utc_date": "2027-02-10T20:00:00Z",
-   "matchday": 25,
+   "id": 560777,
+   "utc_date": "2027-02-07T14:00:00Z",
+   "matchday": 24,
    "status": "TIMED",
-   "home_id": 1076,
+   "home_id": 62,
+   "away_id": 67,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.3553,
+    "draw": 0.2838,
+    "away": 0.3609,
+    "xg_home": 1.3,
+    "xg_away": 1.31
+   }
+  },
+  {
+   "id": 560778,
+   "utc_date": "2027-02-07T14:00:00Z",
+   "matchday": 24,
+   "status": "TIMED",
+   "home_id": 63,
+   "away_id": 65,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.2336,
+    "draw": 0.2598,
+    "away": 0.5066,
+    "xg_home": 1.08,
+    "xg_away": 1.7
+   }
+  },
+  {
+   "id": 560772,
+   "utc_date": "2027-02-07T16:30:00Z",
+   "matchday": 24,
+   "status": "TIMED",
+   "home_id": 57,
    "away_id": 64,
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.1611,
-    "draw": 0.2078,
-    "away": 0.6312,
-    "xg_home": 1.04,
-    "xg_away": 2.24
+    "home": 0.5101,
+    "draw": 0.2653,
+    "away": 0.2246,
+    "xg_home": 1.66,
+    "xg_away": 1.02
    }
   },
   {
    "id": 560784,
-   "utc_date": "2027-02-10T20:00:00Z",
+   "utc_date": "2027-02-09T19:30:00Z",
    "matchday": 25,
    "status": "TIMED",
    "home_id": 322,
@@ -3159,7 +3125,7 @@
   },
   {
    "id": 560785,
-   "utc_date": "2027-02-10T20:00:00Z",
+   "utc_date": "2027-02-09T19:30:00Z",
    "matchday": 25,
    "status": "TIMED",
    "home_id": 58,
@@ -3176,7 +3142,7 @@
   },
   {
    "id": 560786,
-   "utc_date": "2027-02-10T20:00:00Z",
+   "utc_date": "2027-02-09T19:30:00Z",
    "matchday": 25,
    "status": "TIMED",
    "home_id": 354,
@@ -3192,8 +3158,59 @@
    }
   },
   {
+   "id": 560790,
+   "utc_date": "2027-02-09T20:15:00Z",
+   "matchday": 25,
+   "status": "TIMED",
+   "home_id": 66,
+   "away_id": 397,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.3229,
+    "draw": 0.2581,
+    "away": 0.4191,
+    "xg_home": 1.4,
+    "xg_away": 1.63
+   }
+  },
+  {
+   "id": 560782,
+   "utc_date": "2027-02-10T19:30:00Z",
+   "matchday": 25,
+   "status": "TIMED",
+   "home_id": 62,
+   "away_id": 341,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.3421,
+    "draw": 0.3035,
+    "away": 0.3544,
+    "xg_home": 1.15,
+    "xg_away": 1.17
+   }
+  },
+  {
+   "id": 560783,
+   "utc_date": "2027-02-10T19:30:00Z",
+   "matchday": 25,
+   "status": "TIMED",
+   "home_id": 1076,
+   "away_id": 64,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.1611,
+    "draw": 0.2078,
+    "away": 0.6312,
+    "xg_home": 1.04,
+    "xg_away": 2.24
+   }
+  },
+  {
    "id": 560787,
-   "utc_date": "2027-02-10T20:00:00Z",
+   "utc_date": "2027-02-10T19:30:00Z",
    "matchday": 25,
    "status": "TIMED",
    "home_id": 67,
@@ -3210,7 +3227,7 @@
   },
   {
    "id": 560788,
-   "utc_date": "2027-02-10T20:00:00Z",
+   "utc_date": "2027-02-10T19:30:00Z",
    "matchday": 25,
    "status": "TIMED",
    "home_id": 63,
@@ -3227,7 +3244,7 @@
   },
   {
    "id": 560789,
-   "utc_date": "2027-02-10T20:00:00Z",
+   "utc_date": "2027-02-10T20:15:00Z",
    "matchday": 25,
    "status": "TIMED",
    "home_id": 73,
@@ -3243,25 +3260,8 @@
    }
   },
   {
-   "id": 560790,
-   "utc_date": "2027-02-10T20:00:00Z",
-   "matchday": 25,
-   "status": "TIMED",
-   "home_id": 66,
-   "away_id": 397,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.3229,
-    "draw": 0.2581,
-    "away": 0.4191,
-    "xg_home": 1.4,
-    "xg_away": 1.63
-   }
-  },
-  {
    "id": 560791,
-   "utc_date": "2027-02-10T20:00:00Z",
+   "utc_date": "2027-02-11T20:00:00Z",
    "matchday": 25,
    "status": "TIMED",
    "home_id": 349,
@@ -3277,20 +3277,20 @@
    }
   },
   {
-   "id": 560792,
-   "utc_date": "2027-02-20T15:00:00Z",
+   "id": 560797,
+   "utc_date": "2027-02-20T12:30:00Z",
    "matchday": 26,
    "status": "TIMED",
-   "home_id": 65,
-   "away_id": 67,
+   "home_id": 57,
+   "away_id": 63,
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.5633,
-    "draw": 0.2314,
-    "away": 0.2053,
-    "xg_home": 2.01,
-    "xg_away": 1.13
+    "home": 0.626,
+    "draw": 0.239,
+    "away": 0.135,
+    "xg_home": 1.85,
+    "xg_away": 0.73
    }
   },
   {
@@ -3345,74 +3345,6 @@
    }
   },
   {
-   "id": 560796,
-   "utc_date": "2027-02-20T15:00:00Z",
-   "matchday": 26,
-   "status": "TIMED",
-   "home_id": 64,
-   "away_id": 322,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.5063,
-    "draw": 0.2648,
-    "away": 0.2289,
-    "xg_home": 1.65,
-    "xg_away": 1.03
-   }
-  },
-  {
-   "id": 560797,
-   "utc_date": "2027-02-20T15:00:00Z",
-   "matchday": 26,
-   "status": "TIMED",
-   "home_id": 57,
-   "away_id": 63,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.626,
-    "draw": 0.239,
-    "away": 0.135,
-    "xg_home": 1.85,
-    "xg_away": 0.73
-   }
-  },
-  {
-   "id": 560798,
-   "utc_date": "2027-02-20T15:00:00Z",
-   "matchday": 26,
-   "status": "TIMED",
-   "home_id": 351,
-   "away_id": 66,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.4298,
-    "draw": 0.2651,
-    "away": 0.3052,
-    "xg_home": 1.58,
-    "xg_away": 1.3
-   }
-  },
-  {
-   "id": 560799,
-   "utc_date": "2027-02-20T15:00:00Z",
-   "matchday": 26,
-   "status": "TIMED",
-   "home_id": 397,
-   "away_id": 73,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.5407,
-    "draw": 0.2521,
-    "away": 0.2072,
-    "xg_home": 1.79,
-    "xg_away": 1.02
-   }
-  },
-  {
    "id": 560800,
    "utc_date": "2027-02-20T15:00:00Z",
    "matchday": 26,
@@ -3447,6 +3379,108 @@
    }
   },
   {
+   "id": 560792,
+   "utc_date": "2027-02-20T17:30:00Z",
+   "matchday": 26,
+   "status": "TIMED",
+   "home_id": 65,
+   "away_id": 67,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.5633,
+    "draw": 0.2314,
+    "away": 0.2053,
+    "xg_home": 2.01,
+    "xg_away": 1.13
+   }
+  },
+  {
+   "id": 560796,
+   "utc_date": "2027-02-21T14:00:00Z",
+   "matchday": 26,
+   "status": "TIMED",
+   "home_id": 64,
+   "away_id": 322,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.5063,
+    "draw": 0.2648,
+    "away": 0.2289,
+    "xg_home": 1.65,
+    "xg_away": 1.03
+   }
+  },
+  {
+   "id": 560798,
+   "utc_date": "2027-02-21T16:30:00Z",
+   "matchday": 26,
+   "status": "TIMED",
+   "home_id": 351,
+   "away_id": 66,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.4298,
+    "draw": 0.2651,
+    "away": 0.3052,
+    "xg_home": 1.58,
+    "xg_away": 1.3
+   }
+  },
+  {
+   "id": 560799,
+   "utc_date": "2027-02-22T20:00:00Z",
+   "matchday": 26,
+   "status": "TIMED",
+   "home_id": 397,
+   "away_id": 73,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.5407,
+    "draw": 0.2521,
+    "away": 0.2072,
+    "xg_home": 1.79,
+    "xg_away": 1.02
+   }
+  },
+  {
+   "id": 560807,
+   "utc_date": "2027-02-26T20:00:00Z",
+   "matchday": 27,
+   "status": "TIMED",
+   "home_id": 63,
+   "away_id": 341,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.3292,
+    "draw": 0.3022,
+    "away": 0.3685,
+    "xg_home": 1.13,
+    "xg_away": 1.21
+   }
+  },
+  {
+   "id": 560811,
+   "utc_date": "2027-02-27T12:30:00Z",
+   "matchday": 27,
+   "status": "TIMED",
+   "home_id": 322,
+   "away_id": 65,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.2738,
+    "draw": 0.2701,
+    "away": 0.4561,
+    "xg_home": 1.14,
+    "xg_away": 1.55
+   }
+  },
+  {
    "id": 560802,
    "utc_date": "2027-02-27T15:00:00Z",
    "matchday": 27,
@@ -3461,23 +3495,6 @@
     "away": 0.3293,
     "xg_home": 1.35,
     "xg_away": 1.23
-   }
-  },
-  {
-   "id": 560803,
-   "utc_date": "2027-02-27T15:00:00Z",
-   "matchday": 27,
-   "status": "TIMED",
-   "home_id": 66,
-   "away_id": 57,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.2295,
-    "draw": 0.2565,
-    "away": 0.514,
-    "xg_home": 1.09,
-    "xg_away": 1.74
    }
   },
   {
@@ -3532,57 +3549,6 @@
    }
   },
   {
-   "id": 560807,
-   "utc_date": "2027-02-27T15:00:00Z",
-   "matchday": 27,
-   "status": "TIMED",
-   "home_id": 63,
-   "away_id": 341,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.3292,
-    "draw": 0.3022,
-    "away": 0.3685,
-    "xg_home": 1.13,
-    "xg_away": 1.21
-   }
-  },
-  {
-   "id": 560808,
-   "utc_date": "2027-02-27T15:00:00Z",
-   "matchday": 27,
-   "status": "TIMED",
-   "home_id": 58,
-   "away_id": 61,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.451,
-    "draw": 0.2425,
-    "away": 0.3065,
-    "xg_home": 1.82,
-    "xg_away": 1.47
-   }
-  },
-  {
-   "id": 560809,
-   "utc_date": "2027-02-27T15:00:00Z",
-   "matchday": 27,
-   "status": "TIMED",
-   "home_id": 73,
-   "away_id": 64,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.299,
-    "draw": 0.2674,
-    "away": 0.4337,
-    "xg_home": 1.27,
-    "xg_away": 1.57
-   }
-  },
-  {
    "id": 560810,
    "utc_date": "2027-02-27T15:00:00Z",
    "matchday": 27,
@@ -3600,20 +3566,54 @@
    }
   },
   {
-   "id": 560811,
-   "utc_date": "2027-02-27T15:00:00Z",
+   "id": 560809,
+   "utc_date": "2027-02-27T17:30:00Z",
    "matchday": 27,
    "status": "TIMED",
-   "home_id": 322,
-   "away_id": 65,
+   "home_id": 73,
+   "away_id": 64,
    "home_goals": null,
    "away_goals": null,
    "forecast": {
-    "home": 0.2738,
-    "draw": 0.2701,
-    "away": 0.4561,
-    "xg_home": 1.14,
-    "xg_away": 1.55
+    "home": 0.299,
+    "draw": 0.2674,
+    "away": 0.4337,
+    "xg_home": 1.27,
+    "xg_away": 1.57
+   }
+  },
+  {
+   "id": 560808,
+   "utc_date": "2027-02-28T14:00:00Z",
+   "matchday": 27,
+   "status": "TIMED",
+   "home_id": 58,
+   "away_id": 61,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.451,
+    "draw": 0.2425,
+    "away": 0.3065,
+    "xg_home": 1.82,
+    "xg_away": 1.47
+   }
+  },
+  {
+   "id": 560803,
+   "utc_date": "2027-02-28T16:30:00Z",
+   "matchday": 27,
+   "status": "TIMED",
+   "home_id": 66,
+   "away_id": 57,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.2295,
+    "draw": 0.2565,
+    "away": 0.514,
+    "xg_home": 1.09,
+    "xg_away": 1.74
    }
   },
   {
