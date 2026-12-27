@@ -79,7 +79,7 @@
   "tied_title_playoff": false,
   "tied_relegation_playoff": false
  },
- "updated_at": "2026-12-27T10:01:00Z",
+ "updated_at": "2026-12-27T17:50:22Z",
  "source": "football-data.org",
  "matchday": {
   "current": 11,
@@ -145,7 +145,7 @@
  },
  "history": {
   "snapshots": 16,
-  "updated_at": "2026-12-27T10:01:00Z"
+  "updated_at": "2026-12-27T17:50:22Z"
  },
  "teams": [
   {
@@ -1987,7 +1987,36 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
-  "diffs": []
+  "totals_match": false,
+  "diffs": [
+   {
+    "team": "CD Santa Clara",
+    "issue": "totals differ",
+    "ours": [
+     15,
+     26,
+     8
+    ],
+    "api": [
+     16,
+     29,
+     12
+    ]
+   },
+   {
+    "team": "CF Estrela da Amadora",
+    "issue": "totals differ",
+    "ours": [
+     15,
+     15,
+     -5
+    ],
+    "api": [
+     16,
+     15,
+     -9
+    ]
+   }
+  ]
  }
 }
