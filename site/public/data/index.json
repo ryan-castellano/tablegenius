@@ -1,29 +1,29 @@
 {
  "season": "2026-27",
- "updated_at": "2026-12-27T21:55:41Z",
+ "updated_at": "2026-12-28T01:58:22Z",
  "has_backtest": true,
  "leagues": [
   {
    "code": "PL",
    "name": "Premier League",
    "country": "England",
-   "updated_at": "2026-12-27T21:54:24Z",
+   "updated_at": "2026-12-28T01:57:05Z",
    "matchday": {
-    "current": 18,
+    "current": 17,
     "total": 38,
-    "matches_played": 170,
+    "matches_played": 167,
     "matches_total": 380
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-12-27T21:54:23Z",
+   "model_as_of": "2026-12-28T01:57:03Z",
    "has_history": true
   },
   {
    "code": "PD",
    "name": "LaLiga",
    "country": "Spain",
-   "updated_at": "2026-12-27T21:54:36Z",
+   "updated_at": "2026-12-28T01:57:17Z",
    "matchday": {
     "current": 18,
     "total": 38,
@@ -39,7 +39,7 @@
    "code": "SA",
    "name": "Serie A",
    "country": "Italy",
-   "updated_at": "2026-12-27T21:54:49Z",
+   "updated_at": "2026-12-28T01:57:30Z",
    "matchday": {
     "current": 17,
     "total": 38,
@@ -55,7 +55,7 @@
    "code": "BL1",
    "name": "Bundesliga",
    "country": "Germany",
-   "updated_at": "2026-12-27T21:55:02Z",
+   "updated_at": "2026-12-28T01:57:43Z",
    "matchday": {
     "current": 15,
     "total": 34,
@@ -71,7 +71,7 @@
    "code": "FL1",
    "name": "Ligue 1",
    "country": "France",
-   "updated_at": "2026-12-27T21:55:15Z",
+   "updated_at": "2026-12-28T01:57:56Z",
    "matchday": {
     "current": 15,
     "total": 34,
@@ -87,7 +87,7 @@
    "code": "DED",
    "name": "Eredivisie",
    "country": "Netherlands",
-   "updated_at": "2026-12-27T21:55:28Z",
+   "updated_at": "2026-12-28T01:58:08Z",
    "matchday": {
     "current": 15,
     "total": 34,
@@ -103,16 +103,16 @@
    "code": "PPL",
    "name": "Primeira Liga",
    "country": "Portugal",
-   "updated_at": "2026-12-27T21:55:41Z",
+   "updated_at": "2026-12-28T01:58:22Z",
    "matchday": {
     "current": 11,
     "total": 34,
-    "matches_played": 135,
+    "matches_played": 134,
     "matches_total": 306
    },
    "source": "football-data.org",
    "has_probabilities": true,
-   "model_as_of": "2026-12-27T21:55:41Z",
+   "model_as_of": "2026-12-28T01:58:21Z",
    "has_history": true
   }
  ]
