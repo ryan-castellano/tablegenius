@@ -72,7 +72,7 @@
   "tied_title_playoff": false,
   "tied_relegation_playoff": false
  },
- "updated_at": "2027-01-01T10:52:26Z",
+ "updated_at": "2027-01-01T22:31:27Z",
  "source": "football-data.org",
  "matchday": {
   "current": 19,
@@ -153,7 +153,7 @@
  },
  "history": {
   "snapshots": 19,
-  "updated_at": "2027-01-01T10:52:26Z"
+  "updated_at": "2027-01-01T22:31:27Z"
  },
  "teams": [
   {
@@ -2219,7 +2219,42 @@
  ],
  "source_check": {
   "available": true,
-  "totals_match": true,
-  "diffs": []
+  "totals_match": false,
+  "diffs": [
+   {
+    "team": "Leeds United FC",
+    "issue": "totals differ",
+    "ours": [
+     18,
+     30,
+     13
+    ],
+    "api": [
+     19,
+     33,
+     15
+    ]
+   },
+   {
+    "team": "Liverpool FC",
+    "issue": "position differs (tiebreak)",
+    "ours": 4,
+    "api": 5
+   },
+   {
+    "team": "Everton FC",
+    "issue": "totals differ",
+    "ours": [
+     18,
+     19,
+     -7
+    ],
+    "api": [
+     19,
+     19,
+     -9
+    ]
+   }
+  ]
  }
 }
