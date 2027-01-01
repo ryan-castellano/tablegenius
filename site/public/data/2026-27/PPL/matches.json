@@ -1,7 +1,7 @@
 {
  "league": "PPL",
  "season": "2026-27",
- "updated_at": "2026-12-31T22:29:01Z",
+ "updated_at": "2027-01-01T03:31:16Z",
  "results_hash": "7aa29b195f720562bf7cafdf4233002d85a75b98",
  "teams": [
   {
@@ -1975,23 +1975,6 @@
    }
   },
   {
-   "id": 567423,
-   "utc_date": "2027-01-24T00:00:00Z",
-   "matchday": 19,
-   "status": "SCHEDULED",
-   "home_id": 1903,
-   "away_id": 6618,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.8137,
-    "draw": 0.1182,
-    "away": 0.0681,
-    "xg_home": 2.9,
-    "xg_away": 0.71
-   }
-  },
-  {
    "id": 567420,
    "utc_date": "2027-01-24T15:30:00Z",
    "matchday": 19,
@@ -2074,6 +2057,23 @@
     "away": 0.3948,
     "xg_home": 1.32,
     "xg_away": 1.4
+   }
+  },
+  {
+   "id": 567423,
+   "utc_date": "2027-01-25T20:15:00Z",
+   "matchday": 19,
+   "status": "TIMED",
+   "home_id": 1903,
+   "away_id": 6618,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.8137,
+    "draw": 0.1182,
+    "away": 0.0681,
+    "xg_home": 2.9,
+    "xg_away": 0.71
    }
   },
   {
