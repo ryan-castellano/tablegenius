@@ -1,7 +1,7 @@
 {
  "league": "FL1",
  "season": "2026-27",
- "updated_at": "2027-01-01T22:32:18Z",
+ "updated_at": "2027-01-02T03:04:33Z",
  "results_hash": "827e8367825f5310b159191b001d1bead7875735",
  "teams": [
   {
@@ -2229,23 +2229,6 @@
    }
   },
   {
-   "id": 559541,
-   "utc_date": "2027-02-13T00:00:00Z",
-   "matchday": 20,
-   "status": "SCHEDULED",
-   "home_id": 1045,
-   "away_id": 531,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.6225,
-    "draw": 0.218,
-    "away": 0.1596,
-    "xg_home": 1.91,
-    "xg_away": 0.81
-   }
-  },
-  {
    "id": 559542,
    "utc_date": "2027-02-13T00:00:00Z",
    "matchday": 20,
@@ -2260,57 +2243,6 @@
     "away": 0.675,
     "xg_home": 0.93,
     "xg_away": 2.31
-   }
-  },
-  {
-   "id": 559543,
-   "utc_date": "2027-02-13T00:00:00Z",
-   "matchday": 20,
-   "status": "SCHEDULED",
-   "home_id": 525,
-   "away_id": 533,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.5505,
-    "draw": 0.2454,
-    "away": 0.204,
-    "xg_home": 1.65,
-    "xg_away": 0.88
-   }
-  },
-  {
-   "id": 559544,
-   "utc_date": "2027-02-13T00:00:00Z",
-   "matchday": 20,
-   "status": "SCHEDULED",
-   "home_id": 519,
-   "away_id": 576,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.3451,
-    "draw": 0.2437,
-    "away": 0.4112,
-    "xg_home": 1.39,
-    "xg_away": 1.54
-   }
-  },
-  {
-   "id": 559545,
-   "utc_date": "2027-02-13T00:00:00Z",
-   "matchday": 20,
-   "status": "SCHEDULED",
-   "home_id": 511,
-   "away_id": 548,
-   "home_goals": null,
-   "away_goals": null,
-   "forecast": {
-    "home": 0.4003,
-    "draw": 0.2424,
-    "away": 0.3573,
-    "xg_home": 1.54,
-    "xg_away": 1.44
    }
   },
   {
@@ -2362,6 +2294,74 @@
     "away": 0.3392,
     "xg_home": 1.5,
     "xg_away": 1.33
+   }
+  },
+  {
+   "id": 559541,
+   "utc_date": "2027-02-13T19:45:00Z",
+   "matchday": 20,
+   "status": "TIMED",
+   "home_id": 1045,
+   "away_id": 531,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.6225,
+    "draw": 0.218,
+    "away": 0.1596,
+    "xg_home": 1.91,
+    "xg_away": 0.81
+   }
+  },
+  {
+   "id": 559543,
+   "utc_date": "2027-02-13T19:45:00Z",
+   "matchday": 20,
+   "status": "TIMED",
+   "home_id": 525,
+   "away_id": 533,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.5505,
+    "draw": 0.2454,
+    "away": 0.204,
+    "xg_home": 1.65,
+    "xg_away": 0.88
+   }
+  },
+  {
+   "id": 559544,
+   "utc_date": "2027-02-13T19:45:00Z",
+   "matchday": 20,
+   "status": "TIMED",
+   "home_id": 519,
+   "away_id": 576,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.3451,
+    "draw": 0.2437,
+    "away": 0.4112,
+    "xg_home": 1.39,
+    "xg_away": 1.54
+   }
+  },
+  {
+   "id": 559545,
+   "utc_date": "2027-02-14T14:00:00Z",
+   "matchday": 20,
+   "status": "TIMED",
+   "home_id": 511,
+   "away_id": 548,
+   "home_goals": null,
+   "away_goals": null,
+   "forecast": {
+    "home": 0.4003,
+    "draw": 0.2424,
+    "away": 0.3573,
+    "xg_home": 1.54,
+    "xg_away": 1.44
    }
   },
   {
